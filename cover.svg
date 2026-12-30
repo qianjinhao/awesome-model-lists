@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<title>Awesome Model Lists — an index of AI collections</title>
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#515565"/></pattern>
+<linearGradient id="folder" x2="0" y2="1"><stop stop-color="#c9ff64"/><stop offset="1" stop-color="#9add4a"/></linearGradient>
+</defs>
+<rect width="1200" height="300" rx="24" fill="#151729"/>
+<rect width="1200" height="300" rx="24" fill="url(#grid)" opacity=".55"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<g fill="#c5fa66" transform="translate(58 56)"><path d="M-4 0h36M14 -18v36M1 -13l26 26M1 13l26 -26" stroke="#c5fa66" stroke-width="5"/><text x="54" y="7" font-size="18" font-weight="bold" letter-spacing="4">AI COLLECTIONS</text></g>
+<text x="54" y="166" font-weight="bold" font-size="72" letter-spacing="-3" fill="#faf9ef">Awesome Model Lists</text>
+<text x="60" y="235" fill="#c6c9e4" font-size="26">Video  /  Image  /  Audio  /  Code  /  Language</text>
+</g>
+<g stroke="#151729" stroke-width="5" stroke-linejoin="round">
+<path d="M858 237V73Q858 61 870 61H935L955 82H1116Q1130 82 1130 95V237Z" fill="#82bd46"/>
+<g transform="rotate(-13 940 138)"><rect x="871" y="51" width="127" height="171" rx="15" fill="#b5a1ff"/><path d="M893 112l20 -19 20 19 -20 19Z" fill="#fff"/><circle cx="910" cy="75" r="7" fill="#151729"/></g>
+<g transform="rotate(11 1070 109)"><rect x="986" y="40" width="136" height="165" rx="14" fill="#ff916a"/><path d="M1011 94v15m13 -27v39m13 -58v74m13 -54v34m13 -43v50m13 -32v18" stroke-linecap="round"/></g>
+<path d="M858 238L833 137Q831 125 843 125H1140Q1154 125 1150 140L1127 241Q1124 256 1108 256H880Q862 256 858 238Z" fill="url(#folder)"/>
+<rect x="948" y="154" width="90" height="70" rx="15" fill="#151729"/><path d="M984 173L1012 189 984 205Z" fill="#c9ff64" stroke="none"/>
+</g></svg>
