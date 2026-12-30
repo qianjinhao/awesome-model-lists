@@ -1,20 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
-<title>AI Collection Atlas — an index of AI collections</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="298" viewBox="0 0 1200 298">
+<title>AI Collection Atlas</title>
+<defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#393957"/></pattern></defs>
+<rect width="1200" height="298" rx="24" fill="#17182b"/>
+<rect width="1200" height="298" rx="24" fill="url(#dots)"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="63" y="77" font-size="18" letter-spacing="3" font-weight="bold" fill="#c8ff71">SHOWCASES　 /　 TOOLS　 /　 SKILLS</text>
+<text x="58" y="168" font-size="76" fill="white" font-weight="bold" letter-spacing="-3">AI Collection Atlas</text>
+<text x="63" y="228" font-size="25" fill="#dad9f1">124 collections   /   11 tasks   /   4 languages</text></g><svg xmlns="http://www.w3.org/2000/svg" x="748" y="0" width="435" height="298" viewBox="0 0 440 298" fill="none">
 <defs>
-<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#515565"/></pattern>
-<linearGradient id="folder" x2="0" y2="1"><stop stop-color="#c9ff64"/><stop offset="1" stop-color="#9add4a"/></linearGradient>
+<linearGradient id="a" x2="0.8" y2="1"><stop stop-color="#f5ffc9"/><stop offset=".6" stop-color="#c7ff63"/><stop offset="1" stop-color="#9aea51"/></linearGradient>
+<linearGradient id="b" x2=".9" y2="1"><stop stop-color="#dbccff"/><stop offset="1" stop-color="#8963ef"/></linearGradient>
+<linearGradient id="c" x2=".2" y2="1"><stop stop-color="#ffd08b"/><stop offset="1" stop-color="#ff8153"/></linearGradient>
+<path id="tile" d="M-127 9Q-145 0-127-9L-12-66Q0-72 12-66L127-9Q145 0 127 9L12 66Q0 72-12 66Z"/>
+<path id="spark" d="M0-23Q2-2 20 0Q2 2 0 23Q-2 2-20 0Q-2-2 0-23Z"/>
 </defs>
-<rect width="1200" height="300" rx="24" fill="#151729"/>
-<rect width="1200" height="300" rx="24" fill="url(#grid)" opacity=".55"/>
-<g font-family="Arial,Helvetica,sans-serif">
-<g fill="#c5fa66" transform="translate(58 56)"><path d="M-4 0h36M14 -18v36M1 -13l26 26M1 13l26 -26" stroke="#c5fa66" stroke-width="5"/><text x="54" y="7" font-size="18" font-weight="bold" letter-spacing="4">MODEL  /  TASK</text></g>
-<text x="54" y="166" font-weight="bold" font-size="72" letter-spacing="-3" fill="#faf9ef">AI Collection Atlas</text>
-<text x="60" y="235" fill="#c6c9e4" font-size="26">Showcases   /   Tools   /   Agent Skills</text>
-</g>
-<g stroke="#151729" stroke-width="5" stroke-linejoin="round">
-<path d="M858 237V73Q858 61 870 61H935L955 82H1116Q1130 82 1130 95V237Z" fill="#82bd46"/>
-<g transform="rotate(-13 940 138)"><rect x="871" y="51" width="127" height="171" rx="15" fill="#b5a1ff"/><path d="M893 112l20 -19 20 19 -20 19Z" fill="#fff"/><circle cx="910" cy="75" r="7" fill="#151729"/></g>
-<g transform="rotate(11 1070 109)"><rect x="986" y="40" width="136" height="165" rx="14" fill="#ff916a"/><path d="M1011 94v15m13 -27v39m13 -58v74m13 -54v34m13 -43v50m13 -32v18" stroke-linecap="round"/></g>
-<path d="M858 238L833 137Q831 125 843 125H1140Q1154 125 1150 140L1127 241Q1124 256 1108 256H880Q862 256 858 238Z" fill="url(#folder)"/>
-<rect x="948" y="154" width="90" height="70" rx="15" fill="#151729"/><path d="M984 173L1012 189 984 205Z" fill="#c9ff64" stroke="none"/>
-</g></svg>
+<g stroke="#aca9e3" opacity=".42"><circle cx="226" cy="147" r="125"/><circle cx="226" cy="147" r="141" stroke-dasharray="2 7"/><ellipse cx="220" cy="153" rx="219" ry="80" transform="rotate(-24 220 153)"/></g>
+<g stroke="#15172b" stroke-width="3">
+<g transform="translate(222 211)"><use href="#tile" y="8" fill="#cd5531"/><use href="#tile" fill="url(#c)"/><path d="M-69 6L0 40 68 6" stroke-width="2" stroke-dasharray="3 4"/></g>
+<g transform="translate(222 153)"><use href="#tile" y="9" fill="#6140bc"/><use href="#tile" fill="url(#b)"/><path d="M-111 1L0 56 111 1" stroke-width="1.6"/></g>
+<g transform="translate(222 93)"><use href="#tile" y="9" fill="#77ac40"/><use href="#tile" fill="url(#a)"/>
+<g transform="scale(1 .52)" stroke-width="3.4"><circle r="66"/><ellipse rx="31" ry="66"/><ellipse rx="66" ry="28"/><path d="M-66 0H66M0-66V66"/></g></g></g>
+<use href="#spark" x="355" y="57" fill="#faf8ff"/><use href="#spark" x="71" y="190" fill="#c7ff65"/><circle cx="104" cy="75" r="6" fill="#ff9467"/><circle cx="381" cy="173" r="5" fill="#bba7ff"/><circle cx="304" cy="263" r="3" fill="#fefeff"/>
+</svg>
+</svg>

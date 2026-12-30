@@ -1,195 +1,373 @@
-![AI Collection Atlas](cover.svg)
+<a id="top"></a>
 
-<div align="center">
+[![AI Collection Atlas](cover.svg)](https://qianjinhao.github.io/awesome-model-lists/?lang=en)
 
-**AI 合集的合集　·　61 份精选目录　·　案例 35　/　工具 12　/　Skill 14**
+**English**　·　[简体中文](README.zh-CN.md)　·　[日本語](README.ja.md)　·　[Español](README.es.md)
 
-[按任务找](#tasks)　 ·　 [按模型找](#models)　 ·　 [工具与插件](#agents)　 ·　 [推荐合集](#contribute)
+**Explore what people made, then find the prompts, tools and skills behind it.**
 
-</div>
+**[↗ Explore the atlas](https://qianjinhao.github.io/awesome-model-lists/?lang=en)**　 · 　[By task](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=tasks)　 / 　[By model](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models)　 / 　[Timeline](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=dates)
 
-## Tasks
+☆ Star this repository to find it again.　 [＋ Suggest a collection](https://github.com/qianjinhao/awesome-model-lists/issues/new)
 
-[看同题对照和新作品](#showcases)　 / 　[做视频、短剧和动效](#video)　 / 　[玩游戏、拆解交互](#games)
+[By task](#tasks) · [By model](#models) · [Timeline](#dates)　 · 　Reviewed 2026-12-30
 
-[做三维场景与机器人实验](#spatial)　 / 　[做网页与界面](#design)　 / 　[出图、配音与转写](#media)
+### Compare the same task
 
-[做研究、文档和营销](#work)　 / 　[编程、接工具和搭智能体](#agents)
+| By model | Video & motion | Games | Web & design | 3D & spatial | Agents | Comparisons |
+|---|---|---|---|---|---|---|
+| Opus 5.6 | [↗](https://github.com/flowith-ai/awesome-claude-opus-5.6/blob/main/cases/av.md) | [↗](https://github.com/flowith-ai/awesome-claude-opus-5.6/blob/main/cases/games.md) | [↗](https://github.com/flowith-ai/awesome-claude-opus-5.6/blob/main/cases/ui.md) | [↗](https://github.com/flowith-ai/awesome-claude-opus-5.6/blob/main/cases/3d.md) | [↗](https://github.com/flowith-ai/awesome-claude-opus-5.6/blob/main/cases/agents.md) | [↗](https://github.com/flowith-ai/awesome-claude-opus-5.6/blob/main/cases/compare.md) |
+| GPT-6.3 Astra | [↗](https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/cases/av.md) | [↗](https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/cases/games.md) | [↗](https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/cases/ui.md) | [↗](https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/cases/3d.md) | [↗](https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/cases/agents.md) | [↗](https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/cases/compare.md) |
 
-### 同一个任务，两个模型做出了什么？
+<a id="tasks"></a>
 
-| 案例分区 | 🎬 | 🎮 | 🖥️ | 🧊 | 🛠️ | ⚖️ |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| Opus 5.6 | [视频](https://github.com/flowith-ai/awesome-claude-opus-5.6/blob/main/cases/av.md) | [游戏](https://github.com/flowith-ai/awesome-claude-opus-5.6/blob/main/cases/games.md) | [网页](https://github.com/flowith-ai/awesome-claude-opus-5.6/blob/main/cases/ui.md) | [3D](https://github.com/flowith-ai/awesome-claude-opus-5.6/blob/main/cases/3d.md) | [智能体](https://github.com/flowith-ai/awesome-claude-opus-5.6/blob/main/cases/agents.md) | [对照](https://github.com/flowith-ai/awesome-claude-opus-5.6/blob/main/cases/compare.md) |
-| GPT-6.3 Astra | [视频](https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/cases/av.md) | [游戏](https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/cases/games.md) | [网页](https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/cases/ui.md) | [3D](https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/cases/3d.md) | [智能体](https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/cases/agents.md) | [对照](https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/cases/compare.md) |
+## By task
 
-**先看一个例子**　[同一组提示词，两座圣诞小镇](https://github.com/carpentry-liu/awesome-astra-3d)。可以看两版演示、翻提示词、读着色器源码。作者给 Astra 版追加过纠错，适合研究实现差异，不能据此排模型名次。
+[Showcases](#show) · [Video & motion](#film) · [Images](#image) · [3D & spatial](#space) · [World models](#world) · [Games](#play) · [Web & design](#web) · [Coding & agents](#code) · [Music & voice](#audio) · [Work & research](#office) · [Robotics](#robots)
 
-## Models
+<a id="show"></a>
 
+### Showcases · 15
 
-| 模型 | 直接打开合集 |
-| :-- | :-- |
-| Claude Opus 5.6 | [作品总览](https://github.com/flowith-ai/awesome-claude-opus-5.6) · [视频](https://github.com/KinGao294/awesome-opus5-6-videos) · [游戏](https://github.com/JackChen-me/awesome-claude-opus-5.6-games) · [网页](https://github.com/mehditalebidev/claude-opus-5-6-showcase) · [Skill](https://github.com/LuxRealGrowth/awesome-opus-5.6-skills) |
-| GPT-6.3 Astra | [作品总览](https://github.com/flowith-ai/awesome-gpt-6.3-astra) · [视频](https://github.com/mofa-si/awesome-gpt-6-3-astra-videos) · [动效](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design) · [Blender](https://github.com/JackChen-me/awesome-gpt-6.3-astra-blender) · [游戏¹](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) |
-| Claude Sonnet 5.6 | [案例与提示词](https://github.com/evalcases/awesome-claude-sonnet-5-6-cases) · [3D¹](https://github.com/carpentry-liu/awesome-astra-3d) |
-| GPT-Ada | [案例与提示词](https://github.com/evalcases/awesome-gpt-ada-cases) · [机器人¹](https://github.com/LambdaHumanoid/Awesome-Skydive-GPT-Ada-Robotics) · [游戏¹](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) |
-| Gemini 4 Neon | [原型与评测](https://github.com/cheercheung/awesome-gemini-4-neon-use-cases) |
-| Qwen 4 Max / Qwen 4 | [Max 案例](https://github.com/sandbase-lab/awesome-qwen4-max) · [Qwen 4 视频](https://github.com/BeatAPI/awesome-qwen4-videos) |
-| Fable 5.2 / GLM-5.4 | [跨模型游戏¹](https://github.com/ygx2378/awesome-fable-5-2-games) |
-| Seedance / 可灵 | [复跑对照](https://github.com/LearnPrompt/awesome-seedance) · [Seedance 2.0](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts) · [可灵 3.0](https://github.com/DSeaStar/awesome-kling) |
-| Grok Imagine / Muse | [Grok 视频](https://github.com/YouMind-OpenLab/awesome-grok-imagine-prompts) · [Muse 视频](https://github.com/apimodels/muse-video-prompts) |
-| Nano Banana 3 / Qwen Image 2.1 | [Nano Banana 模板](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · [Qwen 成图](https://github.com/fujc683/awesome-qwen-image-prompts) |
+- **[Opus 5.6](https://github.com/flowith-ai/awesome-claude-opus-5.6)** · Examples — Film, physics and UI demos with original X posts
+- **[GPT-6.3 Astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra)** · Examples — Trace a demo back to code or a creator’s notes
+- **[Sonnet 5.6](https://github.com/evalcases/awesome-claude-sonnet-5-6-cases)** · Examples — Outputs paired with the task and available prompts
+- **[GPT-Ada](https://github.com/evalcases/awesome-gpt-ada-cases)** · Examples — Explore inputs and results from public experiments
+- **[Gemini 4 Neon](https://github.com/cheercheung/awesome-gemini-4-neon-use-cases)** · Examples — Interface prototypes, workflows and reported limits
+- **[Qwen 4 Max](https://github.com/sandbase-lab/awesome-qwen4-max)** · Examples — Watch demos and compare prompts across models
+- **[AI Showcase](https://github.com/YuanyuanMa03/awesome-ai-showcase)** · Examples — Starter prompts for projects across four model families
+- **[GPT-6.2 Astra](https://github.com/sandbase-lab/awesome-gpt-6-2-astra)** · Examples — Three.js, WebGPU and video demos with prompts
+- **[GPT-5.6](https://github.com/Evolink-AI/awesome-gpt-5.6-usecases)** · Examples — Coding, automation and limitations from a commercial hub
+- **[Gemini 4 Hydrogen](https://github.com/sandbase-lab/awesome-gemini-4-hydrogen)** · Examples — 3D scenes, motion graphics and games
+- **[Gemini 4 Argon · Code](https://github.com/sandbase-lab/awesome-gemini4-argon)** · Examples — WebGL, SVG and Canvas demos with prompts
+- **[Gemini 3](https://github.com/YouMind-OpenLab/awesome-gemini-3-prompts)** · Examples — Community prompts for creative tasks
+- **[Kimi K3.1](https://github.com/sandbase-lab/awesome-kimi-k3-1)** · Examples — 3D worlds, animations and short games
+- **[GLM-5.4](https://github.com/cheercheung/awesome-glm-5-4-use-cases)** · Examples — Public projects with links to sources
+- **[Qwen3.6-Plus](https://github.com/AlibabaCloud-Official/Awesome-Qwen3.6)** · Examples — Official demos and agent resources
 
-| 通用生态 · 不限定版本 | 直接打开合集 |
-| :-- | :-- |
-| OpenAI / Codex | [代码示例](https://github.com/openai/openai-cookbook) · [工具](https://github.com/RoggeOhta/awesome-codex-cli) · [插件](https://github.com/openai/plugins) |
-| Anthropic / Claude Code | [代码示例](https://github.com/anthropics/claude-cookbooks) · [工具](https://github.com/hesreallyhim/awesome-claude-code) · [Skills](https://github.com/anthropics/skills) · [插件](https://github.com/anthropics/claude-plugins-official) |
-| Google / Gemini | [代码示例](https://github.com/google-gemini/cookbook) · [CLI](https://github.com/Piebald-AI/awesome-gemini-cli) · [Stitch](https://github.com/google-labs-code/stitch-skills) |
-| DeepSeek | [应用接入](https://github.com/deepseek-ai/awesome-deepseek-integration) · [Harness 插件](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) |
-| 音视频制作 | [Remotion](https://github.com/remotion-dev/skills) · [Pexo](https://github.com/pexoai/pexo-skills) · [ElevenLabs](https://github.com/elevenlabs/skills) |
+↑ [By task](#tasks)　·　[By model](#models)　·　[Timeline](#dates)
 
-¹ 多模型合辑，打开后按作品查看具体归属。型号沿用上游标注，部分作品由多个模型协作完成。下方每个仓库只计一次。
+<a id="film"></a>
 
-## Showcases
+### Video & motion · 28
 
-**看同题对照和新作品**
+- **[Opus 5.6 · Shot studies](https://github.com/KinGao294/awesome-opus5-6-videos)** · Examples — Original prompts distinguished from reconstructions
+- **[Opus 5.6 · Reel](https://github.com/yihui-dev/awesome-opus5-6-videos)** · Examples — A highlight reel organized by storytelling technique
+- **[GPT-6.3 Astra · Shorts](https://github.com/mofa-si/awesome-gpt-6-3-astra-videos)** · Examples — Code-rendered films with prompt availability marked
+- **[Astra Motion](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design)** · Examples — Product launches, animated charts and kinetic type
+- **[Qwen 4](https://github.com/BeatAPI/awesome-qwen4-videos)** · Examples — Architecture and motion clips from creators’ posts
+- **[AI Video Prompts](https://github.com/Li-Evan/awesome-ai-video-prompts)** · Examples — Browse shots by subject and inspect the prompt
+- **[Seedance](https://github.com/LearnPrompt/awesome-seedance)** · Examples — Original clips alongside reruns and shot templates
+- **[Seedance 2.0](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts)** · Examples — Storyboards with shot timing and prompt text
+- **[Kling 3.0 / Omni](https://github.com/DSeaStar/awesome-kling)** · Examples — Dialogue, food shots and multimodal examples
+- **[Grok Imagine](https://github.com/YouMind-OpenLab/awesome-grok-imagine-prompts)** · Examples — Video prompts with thumbnails and an external player
+- **[Muse](https://github.com/apimodels/muse-video-prompts)** · Examples — Video prompts sourced from X
+- **[AI Video Creation](https://github.com/ZanePoe/awesome_ai_video_creation)** · Tools — Compare editors and automated production tools
+- **[AI Video Agents](https://github.com/vargHQ/awesome-ai-video-agents)** · Tools — Video tools and MCP servers for coding agents
+- **[Drama & Comics](https://github.com/UnderleveledBuilder/awesome-short-drama-skills)** · Skills — Choose skills for scripts, dialogue and storyboards
+- **[Remotion](https://github.com/remotion-dev/skills)** · Skills — Official skills for captions, maps and rendering
+- **[Pexo](https://github.com/pexoai/pexo-skills)** · Skills — Produce clips from scripts, images or audio via Pexo
+- **[Grok Imagine · Motion](https://github.com/imagineVid/awesome-grok-imagine-video-prompts-and-skills)** · Examples — Study shot briefs, motion and sound with creator credits
+- **[Sora 2](https://github.com/zhangchenchen/awesome_sora2_prompt)** · Examples — Historical prompts for planning shots
+- **[Claude 5.5](https://github.com/zhuyansen/awesome-opus-5.5-video)** · Examples — Opus and Sonnet motion studies and comparisons
+- **[Fable 5.2 · Films](https://github.com/BubbleBrainBB/awesome-fable-5.2)** · Examples — Pictures and audio computed in code
+- **[Gemini 4 Argon · Video](https://github.com/yihui-dev/awesome-gemini4-argon-videos)** · Examples — Find sample clips and prompts by creator
+- **[Veo 3](https://github.com/jax-explorer/awesome-veo3-videos)** · Examples — Early video styles and shot ideas
+- **[MiniMax H3 · Prompts](https://github.com/BeatAPI/awesome-minimax-h3-prompts)** · Examples — Video prompts with preview clips
+- **[Wan 2.2](https://github.com/vdaular/AI_Joe_ComfyUI_Workflows)** · Examples — ComfyUI JSON files for image, text and long video
+- **[LTX-2](https://github.com/wildminder/awesome-ltx2)** · Tools — Model weights, text encoders and tools
+- **[HappyHorse](https://github.com/techedger/awesome-happyhorse-prompts)** · Examples — Text, first-frame and reference-guided clips
+- **[Runway & ComfyUI](https://github.com/RosenFFF/awesome-ai-video-comfyui-workflows)** · Tools — Scripts, storyboards, camera movement and editing
+- **[Veo / Jimeng / Hailuo](https://github.com/songguoxs/awesome-video-prompts)** · Examples — Chinese archive of video prompts across models
 
-| 合集 | 类型 | 适合拿来做什么 |
-| :-- | :-- | :-- |
-| [Opus 5.6 · Flowith](https://github.com/flowith-ai/awesome-claude-opus-5.6) | 案例 | 从 X 原帖看代码动画、网页与物理模拟，另有同题对照 |
-| [GPT-6.3 Astra · Flowith](https://github.com/flowith-ai/awesome-gpt-6.3-astra) | 案例 | 看演示后继续找代码、提示词和作者公开的制作过程 |
-| [Sonnet 5.6 · EvalCases](https://github.com/evalcases/awesome-claude-sonnet-5-6-cases) | 案例 | 按预览挑作品，再看背景和作者公开的提示词 |
-| [GPT-Ada · EvalCases](https://github.com/evalcases/awesome-gpt-ada-cases) | 案例 | 从作品回看任务描述、输入与输出 |
-| [Gemini 4 Neon](https://github.com/cheercheung/awesome-gemini-4-neon-use-cases) | 案例 | 查界面原型、工作流和实际评测中遇到的限制 |
-| [Qwen 4 Max](https://github.com/sandbase-lab/awesome-qwen4-max) | 案例 | 找视频、提示词及模型对比 |
-| [AI Showcase](https://github.com/YuanyuanMa03/awesome-ai-showcase) | 案例 | 跨 Claude、ChatGPT、Grok 和 Gemini 找点子，附入门提示词 |
+↑ [By task](#tasks)　·　[By model](#models)　·　[Timeline](#dates)
 
-[↑ 按任务](#tasks)　·　[按模型](#models)
+<a id="image"></a>
 
-## Video
+### Images · 16
 
-**做视频、短剧和动效**
+- **[Nano Banana 3](https://github.com/nexu-io/awesome-nano-banana-3-prompts)** · Examples — Choose templates by visual capability
+- **[Qwen Image 2.1](https://github.com/fujc683/awesome-qwen-image-prompts)** · Examples — Preview images with their prompts by category
+- **[Open Image Prompts](https://github.com/NanmiCoder/open-image-prompts)** · Examples — Visual archive with a separate downloadable dataset
+- **[ComfyUI Templates](https://github.com/Comfy-Org/workflow_templates)** · Tools — Official workflows and reusable subgraphs
+- **[ComfyUI](https://github.com/lucianosb/awesome-comfyui)** · Tools — Custom nodes, interfaces and extensions
+- **[GPT-4o](https://github.com/jamez-bondos/awesome-gpt4o-images)** · Examples — Early image prompts and GPT Image 1 examples
+- **[Nano Banana / Pro](https://github.com/PicoTrex/Awesome-Nano-Banana-images)** · Examples — Compare early edits with newer image models
+- **[Doubao](https://github.com/zhangheli/awesome-doubao-images)** · Examples — Early image examples with Chinese prompts
+- **[Seedream 5.0](https://github.com/fujc683/awesome-seedream-5-prompts)** · Examples — Reference images and descriptions by category
+- **[FLUX.2](https://github.com/fujc683/awesome-flux-2-prompts)** · Examples — Browse prompts by image preview
+- **[GPT Image 2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)** · Examples — Look up generation prompts by visual result
+- **[GPT Image 2 · Lovimg](https://github.com/nansshan/awesome-gpt-image-2-5)** · Examples — Gallery labeled v2 despite the repository name
+- **[Z-Image Turbo](https://github.com/camenduru/awesome-z-image-turbo)** · Examples — An archive of prompts and early results
+- **[Ideogram 4.0](https://github.com/EvoLinkAI/awesome-ideogram-4.0-prompts)** · Examples — Images and prompts from a commercial gallery
+- **[Recraft](https://github.com/freebeatfit/awesome-recraft-prompts)** · Examples — Logos, packaging, posters and icons
+- **[Image & Video Prompts](https://github.com/ai-boost/awesome-image-video-prompts)** · Examples — Trace results to sources and explore editing recipes
 
-| 合集 | 类型 | 适合拿来做什么 |
-| :-- | :-- | :-- |
-| [Opus 5.6 · 镜头拆解](https://github.com/KinGao294/awesome-opus5-6-videos) | 案例 | 区分作者公开的提示词和整理者看画面反推的版本 |
-| [Opus 5.6 · 精选放映](https://github.com/yihui-dev/awesome-opus5-6-videos) | 案例 | 先看剪辑集锦，再按叙事、科普或动效找作者 |
-| [GPT-6.3 Astra · 短片](https://github.com/mofa-si/awesome-gpt-6-3-astra-videos) | 案例 | 代码短片与讲解动画，未公开提示词的作品会注明 |
-| [GPT-6.3 Astra · 动效](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design) | 案例 | 拆看产品发布片、手机界面、数据图表和动态排版 |
-| [Qwen 4 · 视频](https://github.com/BeatAPI/awesome-qwen4-videos) | 案例 | 按创作者原帖找建筑等题材的演示 |
-| [AI Video Prompts](https://github.com/Li-Evan/awesome-ai-video-prompts) | 案例 | 跨模型按拍摄题材找样片与提示词 |
-| [Seedance](https://github.com/LearnPrompt/awesome-seedance) | 案例 | 对照原片和复跑结果，再挑纪实或商业镜头模板 |
-| [Seedance 2.0](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts) | 案例 | 需要完整分镜和时长描述时看这里 |
-| [可灵 3.0 / Omni](https://github.com/DSeaStar/awesome-kling) | 案例 | 找带对白的 Vlog、俯拍美食和多模态输入示例 |
-| [Grok Imagine](https://github.com/YouMind-OpenLab/awesome-grok-imagine-prompts) | 案例 | 在 README 看缩略图和提示词，完整播放需跳转 |
-| [Muse](https://github.com/apimodels/muse-video-prompts) | 案例 | 查看从 X 整理的视频提示词 |
-| [AI Video Creation](https://github.com/ZanePoe/awesome_ai_video_creation) | 工具 | 比较剪辑工作台、生成和制作自动化项目 |
-| [AI Video Agents](https://github.com/vargHQ/awesome-ai-video-agents) | 工具 | 找能接入 Codex 或 Claude Code 的视频工具及 MCP 服务 |
-| [短剧与漫剧](https://github.com/UnderleveledBuilder/awesome-short-drama-skills) | Skill | 从选题、改编到对白和分镜，按优缺点选技能包 |
-| [Remotion](https://github.com/remotion-dev/skills) | Skill | 按字幕、地图、渲染等环节找官方技能 |
-| [Pexo](https://github.com/pexoai/pexo-skills) | Skill | 用脚本、图片或声音组织视频制作，涉及第三方服务 |
+↑ [By task](#tasks)　·　[By model](#models)　·　[Timeline](#dates)
 
-[↑ 按任务](#tasks)　·　[按模型](#models)
+<a id="space"></a>
 
-## Games
+### 3D & spatial · 8
 
-**玩游戏、拆解交互**
+- **[Awesome AI 3D](https://github.com/carpentry-liu/awesome-astra-3d)** · Examples — Find Blender files, Three.js source and paired demos
+- **[Astra Blender](https://github.com/JackChen-me/awesome-gpt-6.3-astra-blender)** · Examples — 3D scenes and shorts made with GPT-6.3 Astra
+- **[Astra / Claude / Kimi](https://github.com/TripoGrowthLab/awesome-3d-prompts)** · Examples — Games, scenes, 3D assets and animation with sources
+- **[Claude 3D](https://github.com/sunsiyuan/awesome-claude-3d-videos)** · Examples — Recordings of code-generated 3D scenes
+- **[CAD & Image to 3D](https://github.com/RosenFFF/awesome-ai-architecture-cad-3d)** · Tools — Interior renders, STL and GLB workflows
+- **[AI Archviz](https://github.com/QuantGeekDev/awesome-ai-archviz)** · Tools — From floor plans and furniture to virtual tours
+- **[Gaussian Skills](https://github.com/jaccen/Awesome-Gaussian-Skills)** · Skills — Compare 3D Gaussian splatting methods and demos
+- **[Hunyuan3D / TripoSG / TRELLIS](https://github.com/wendashi/awesome-3D-Generative-Models)** · Research — Research organized by representation and method
 
-| 合集 | 类型 | 适合拿来做什么 |
-| :-- | :-- | :-- |
-| [Opus 5.6 Games](https://github.com/JackChen-me/awesome-claude-opus-5.6-games) | 案例 | 区分有试玩链接的作品和仅有演示的作品 |
-| [Astra Games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) | 案例 | 按标签查网页游戏和验证备注，含 Ada 与 Opus 作品 |
-| [多模型游戏馆](https://github.com/ygx2378/awesome-fable-5-2-games) | 案例 | 按动作、探索、竞速、策略找作品，含 Fable 5.2 和 GLM-5.4 |
-| [HTML Games](https://github.com/moolukk/awesome-ai-html-games) | 案例 | 重点看单文件游戏和交互页面，适合研究实现 |
-| [GameDev Skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Skill | 按 Godot、Unity、Three.js 等引擎和玩法选技能 |
+↑ [By task](#tasks)　·　[By model](#models)　·　[Timeline](#dates)
 
-[↑ 按任务](#tasks)　·　[按模型](#models)
+<a id="world"></a>
 
-## Spatial
+### World models · 6
 
-**做三维场景与机器人实验**
+- **[Genie 4](https://github.com/BeatAPI/awesome-genie-4-prompts)** · Examples — 19 prompts, previews and recordings of generated worlds
+- **[World Model Registry](https://github.com/rishsadh/world-model-registry)** · Tools — Compare file export and streaming options
+- **[NVIDIA Cosmos](https://github.com/ajeetraina/awesome-nvidia-cosmos)** · Tools — Prediction, scene transfer and physical reasoning
+- **[Marble & Worlds](https://github.com/ljhou/awesome-world-models-video-games-3d)** · Examples — Scene generation survey including World Labs Marble
+- **[3D & 4D Worlds](https://github.com/worldbench/awesome-3d-4d-world-models)** · Research — Spatial representations, prediction and benchmarks
+- **[Interactive Worlds](https://github.com/EasonTuT/Awesome-Interactive-World-Model)** · Research — Explore temporal consistency and control research
 
-| 合集 | 类型 | 适合拿来做什么 |
-| :-- | :-- | :-- |
-| [Awesome AI 3D](https://github.com/carpentry-liu/awesome-astra-3d) | 案例 | 按演示、原提示词、Blender 工程或 Three.js 源码筛选 |
-| [Astra Blender](https://github.com/JackChen-me/awesome-gpt-6.3-astra-blender) | 案例 | 专看 GPT-6.3 Astra 的三维短片与场景 |
-| [Skydive 与 GPT-Ada](https://github.com/LambdaHumanoid/Awesome-Skydive-GPT-Ada-Robotics) | 案例 | 按机器人任务查社区演示，注意区分仿真和实机 |
+↑ [By task](#tasks)　·　[By model](#models)　·　[Timeline](#dates)
 
-[↑ 按任务](#tasks)　·　[按模型](#models)
+<a id="play"></a>
 
-## Design
+### Games · 7
 
-**做网页与界面**
+- **[Opus 5.6 Games](https://github.com/JackChen-me/awesome-claude-opus-5.6-games)** · Examples — Playable games separated from recorded demos
+- **[Astra Games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games)** · Examples — Filter web games by tags and inspect verification notes
+- **[Game Arcade](https://github.com/ygx2378/awesome-fable-5-2-games)** · Examples — Action, racing and strategy across model families
+- **[HTML Games](https://github.com/moolukk/awesome-ai-html-games)** · Examples — Study interactive projects built in one HTML file
+- **[GameDev Skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)** · Skills — Pick skills by engine, from Godot to Three.js
+- **[GPT-6 Astra · Games](https://github.com/MartinDelophy/awesome-gpt-6-astra)** · Examples — Try games and read how they were made
+- **[Fable 5.2 · Play](https://github.com/fengyiqicoder/awesome-fable-5.2)** · Examples — Interactive projects separated from video demos
 
-| 合集 | 类型 | 适合拿来做什么 |
-| :-- | :-- | :-- |
-| [Opus 5.6 Showcase](https://github.com/mehditalebidev/claude-opus-5-6-showcase) | 案例 | 每个静态网页项目都附 PROMPT.md，可对照工具和小游戏的实现 |
-| [Opus 5.6 · 20 次复刻](https://github.com/az9713/opus-5.6-20-showcases) | 案例 | 从同一批公开视频重做交互页面、游戏和影片，注明原作者 |
-| [Vibe Coding Websites](https://github.com/liyupi/awesome-vibe-coding-websites) | 案例 | 按页面挑模板、组件与动效，配提示词和 DESIGN.md |
-| [Designer Skills](https://github.com/Owl-Listener/designer-skills) | Skill | 按设计任务挑技能包 |
-| [Google Stitch](https://github.com/google-labs-code/stitch-skills) | Skill | 找 Stitch 的设计技能和插件 |
-| [Vercel Skills](https://github.com/vercel-labs/agent-skills) | Skill | 审查网页设计、React 实现和页面过渡 |
-| [Opus 5.6 Skills](https://github.com/LuxRealGrowth/awesome-opus-5.6-skills) | Skill | 从真实作品反推工作步骤，附来源。属于社区整理 |
+↑ [By task](#tasks)　·　[By model](#models)　·　[Timeline](#dates)
 
-[↑ 按任务](#tasks)　·　[按模型](#models)
+<a id="web"></a>
 
-## Media
+### Web & design · 9
 
-**出图、配音与转写**
+- **[Opus 5.6 Showcase](https://github.com/mehditalebidev/claude-opus-5-6-showcase)** · Examples — Static web apps with a prompt file for each project
+- **[Opus 5.6 × 20](https://github.com/az9713/opus-5.6-20-showcases)** · Examples — Twenty recreations with credits to the original creators
+- **[Vibe Coding Websites](https://github.com/liyupi/awesome-vibe-coding-websites)** · Examples — Page templates with live previews and design notes
+- **[Designer Skills](https://github.com/Owl-Listener/designer-skills)** · Skills — Choose a skill pack by design task
+- **[Google Stitch](https://github.com/google-labs-code/stitch-skills)** · Skills — Design skills and plugins for Stitch
+- **[Vercel Skills](https://github.com/vercel-labs/agent-skills)** · Skills — Review React, transitions and interface design
+- **[Opus 5.6 Skills](https://github.com/LuxRealGrowth/awesome-opus-5.6-skills)** · Skills — Community workflows reconstructed from real projects
+- **[Sonnet 5.5](https://github.com/mehditalebidev/claude-sonnet-5-5-showcase)** · Examples — Ten browser apps and games with reusable prompts
+- **[Claude Artifacts](https://github.com/xianyu110/Awesome-Claude-Artifacts-CN)** · Examples — Early Chinese archive with unverified external demos
 
-| 合集 | 类型 | 适合拿来做什么 |
-| :-- | :-- | :-- |
-| [Nano Banana 3](https://github.com/nexu-io/awesome-nano-banana-3-prompts) | 案例 | 按能力找模板和参考图 |
-| [Qwen Image 2.1](https://github.com/fujc683/awesome-qwen-image-prompts) | 案例 | 按类别对照提示词与成图 |
-| [Open Image Prompts](https://github.com/NanmiCoder/open-image-prompts) | 案例 | 从预览图找同类提示词，数据与浏览工具分开提供 |
-| [ComfyUI Templates](https://github.com/Comfy-Org/workflow_templates) | 工具 | 找官方工作流模板和子图蓝图 |
-| [ComfyUI 生态](https://github.com/lucianosb/awesome-comfyui) | 工具 | 需要补节点或换界面时查扩展 |
-| [ElevenLabs](https://github.com/elevenlabs/skills) | Skill | 把文字转成旁白、将录音转成带时间戳的文本或接入实时对话 |
+↑ [By task](#tasks)　·　[By model](#models)　·　[Timeline](#dates)
 
-[↑ 按任务](#tasks)　·　[按模型](#models)
+<a id="code"></a>
 
-## Work
+### Coding & agents · 23
 
-**做研究、文档和营销**
+- **[Codex CLI](https://github.com/RoggeOhta/awesome-codex-cli)** · Tools — Terminal extensions, plugins and subagents
+- **[OpenAI Plugins](https://github.com/openai/plugins)** · Tools — See how skills, commands and config fit together
+- **[Claude Code](https://github.com/hesreallyhim/awesome-claude-code)** · Tools — Developer workflows and community extensions
+- **[Claude Plugins](https://github.com/anthropics/claude-plugins-official)** · Tools — Plugin examples maintained by Anthropic
+- **[Gemini CLI](https://github.com/Piebald-AI/awesome-gemini-cli)** · Tools — Extend the command line with Gemini tools
+- **[DeepSeek Harness](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)** · Tools — Community directory of DSH plugins
+- **[DeepSeek Integrations](https://github.com/deepseek-ai/awesome-deepseek-integration)** · Tools — Find compatible apps and integration options
+- **[MCP Servers](https://github.com/punkpeye/awesome-mcp-servers)** · Tools — Connect external services by task
+- **[Agent Skills](https://github.com/VoltAgent/claude-code-skills)** · Skills — Discover skills by publisher and use case
+- **[Docker Skills](https://github.com/docker/skills)** · Skills — Container workflows for coding assistants
+- **[GenAI Agents](https://github.com/NirDiamant/GenAI_Agents)** · Examples — Study agents through application examples
+- **[OpenAI Cookbook](https://github.com/openai/openai-cookbook)** · Examples — API recipes and version-specific examples
+- **[Claude Cookbooks](https://github.com/anthropics/claude-cookbooks)** · Examples — Tool use, integrations and multimodal inputs
+- **[Gemini Cookbook](https://github.com/google-gemini/cookbook)** · Examples — Runnable notebooks for multimodal applications
+- **[xAI Cookbook](https://github.com/xai-org/xai-cookbook)** · Examples — Build podcasts, voice assistants and X post analysis
+- **[Grok Build](https://github.com/DominikTobureto/awesome-grok-build)** · Skills — Skills, plugins and setup for coding
+- **[Gemma](https://github.com/google-gemma/awesome-gemma)** · Tools — Model variants, inference and fine-tuning guides
+- **[GLM-5.3](https://github.com/archorfight/awesome-glm-5.3)** · Tools — Quantization, deployment and field reports
+- **[MiniMax H3 · Tools](https://github.com/MiniMax-AI/awesome-minimax-h3-integration)** · Tools — Apps, developer tools and integrations
+- **[Mistral](https://github.com/mistralai/cookbook)** · Examples — Official recipes and notebooks
+- **[Mistral Vibe](https://github.com/kesslernity/awesome-mistral-vibe-skills)** · Skills — Coding assistant skills organized by task
+- **[Cohere](https://github.com/cohere-ai/cohere-developer-experience/blob/main/notebooks/README.md)** · Examples — Current examples replacing the archived notebooks repo
+- **[GitHub Copilot](https://github.com/github/awesome-copilot)** · Tools — Community agents, instructions and skills
 
-| 合集 | 类型 | 适合拿来做什么 |
-| :-- | :-- | :-- |
-| [Research Skills](https://github.com/luwill/research-skills) | Skill | 检索论文、准备可编辑的报告幻灯片，核对表格里的证据 |
-| [Anthropic Skills](https://github.com/anthropics/skills) | Skill | 参考文档、表格、演示稿处理的官方技能示例 |
-| [Marketing Skills](https://github.com/coreyhaines31/marketingskills) | Skill | 按落地页、文案和转化分析挑营销技能 |
+↑ [By task](#tasks)　·　[By model](#models)　·　[Timeline](#dates)
 
-[↑ 按任务](#tasks)　·　[按模型](#models)
+<a id="audio"></a>
 
-## Agents
+### Music & voice · 3
 
-**编程、接工具和搭智能体**
+- **[ElevenLabs](https://github.com/elevenlabs/skills)** · Skills — Voiceovers, timestamped transcripts and live dialogue
+- **[Suno · Tools](https://github.com/Zizwar/Awesome-Suno)** · Tools — Music production tools and projects
+- **[Suno · Prompts](https://github.com/naqashmunir21/awesome-suno-prompts)** · Examples — Find music prompts by genre
 
-| 合集 | 类型 | 适合拿来做什么 |
-| :-- | :-- | :-- |
-| [Codex CLI](https://github.com/RoggeOhta/awesome-codex-cli) | 工具 | 查终端扩展、插件与子智能体 |
-| [OpenAI Plugins](https://github.com/openai/plugins) | 工具 | 从官方 Codex 插件示例看技能、命令和配置如何组合 |
-| [Claude Code](https://github.com/hesreallyhim/awesome-claude-code) | 工具 | 浏览开发工作流和社区扩展 |
-| [Claude Plugins](https://github.com/anthropics/claude-plugins-official) | 工具 | 查 Anthropic 维护的插件和目录结构 |
-| [Gemini CLI](https://github.com/Piebald-AI/awesome-gemini-cli) | 工具 | 找命令行开发扩展 |
-| [DeepSeek Harness](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 工具 | 浏览社区维护的 DSH 插件目录 |
-| [DeepSeek Integrations](https://github.com/deepseek-ai/awesome-deepseek-integration) | 工具 | 按应用查 DeepSeek 接入方式 |
-| [MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) | 工具 | 按外部服务找可接入的服务器 |
-| [Agent Skills](https://github.com/VoltAgent/claude-code-skills) | Skill | 按开发团队查技能来源和使用场景 |
-| [Docker Skills](https://github.com/docker/skills) | Skill | 把容器开发任务接入编程助手 |
-| [GenAI Agents](https://github.com/NirDiamant/GenAI_Agents) | 案例 | 按应用场景拆解智能体示例 |
-| [OpenAI Cookbook](https://github.com/openai/openai-cookbook) | 案例 | 按任务查 API 代码示例，留意示例标注的版本 |
-| [Claude Cookbooks](https://github.com/anthropics/claude-cookbooks) | 案例 | 查工具调用、多模态输入和第三方集成 |
-| [Gemini Cookbook](https://github.com/google-gemini/cookbook) | 案例 | 从 API 示例进入可运行的多模态笔记本 |
+↑ [By task](#tasks)　·　[By model](#models)　·　[Timeline](#dates)
 
-[↑ 按任务](#tasks)　·　[按模型](#models)
+<a id="office"></a>
 
-## Contribute
+### Work & research · 7
 
-推荐一份你会反复打开的合集。请附上[仓库地址、适用任务和两个代表条目](https://github.com/qianjinhao/awesome-model-lists/issues/new)，有商业关联请说明。
+- **[Research Skills](https://github.com/luwill/research-skills)** · Skills — Search papers, check evidence and build editable slides
+- **[Anthropic Skills](https://github.com/anthropics/skills)** · Skills — Official examples for documents, sheets and slides
+- **[Marketing Skills](https://github.com/coreyhaines31/marketingskills)** · Skills — Landing pages, copywriting and conversion analysis
+- **[Grok Bot](https://github.com/sit-in/awesome-grokbot-playbooks)** · Tools — Chinese automation recipes with verification notes
+- **[Grok](https://github.com/langgptai/awesome-grok-prompts)** · Examples — Conversation templates spanning Grok versions
+- **[DeepSeek](https://github.com/langgptai/awesome-deepseek-prompts)** · Examples — Conversation prompts and V4 reasoning tips
+- **[Llama 2 / 3 / 4](https://github.com/langgptai/awesome-llama-prompts)** · Examples — Compare prompt formats across generations
 
-- **案例**优先收有作品预览、原帖、代码或提示词的目录。反推提示词和原作者公开内容分开标注。
-- **工具与 Skill** 收能按用途挑选的工具目录、插件集或技能包。仓库名不限，单一产品介绍不收。
-- **更新** 新模型发布后优先补实际作品。检查归档状态、示例版本和链接，淘汰过时教程、重复搬运及只有论文标题的清单。
+↑ [By task](#tasks)　·　[By model](#models)　·　[Timeline](#dates)
 
-Reviewed 2026-12-30 · Repository descriptions and activity checked. Third-party claims, demos and skills have not been independently tested.
+<a id="robots"></a>
+
+### Robotics · 2
+
+- **[Skydive & GPT-Ada](https://github.com/LambdaHumanoid/Awesome-Skydive-GPT-Ada-Robotics)** · Examples — Browse robot tasks and check simulation vs hardware
+- **[GPT-6 Astra · Robotics](https://github.com/zjwzcx/Awesome-Astra-Embodied-AI)** · Examples — Robot control tasks and demo footage
+
+↑ [By task](#tasks)　·　[By model](#models)　·　[Timeline](#dates)
+
+<a id="models"></a>
+
+## By model
+
+Model credits come from the listed projects. Repositories and descriptions were reviewed. Demos and skills have not all been tested.
+
+**[Claude ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=Claude)**　[Opus 5.6](https://github.com/flowith-ai/awesome-claude-opus-5.6) · [Sonnet 5.6](https://github.com/evalcases/awesome-claude-sonnet-5-6-cases) · [AI Showcase](https://github.com/YuanyuanMa03/awesome-ai-showcase) · [Opus 5.6 · Shot studies](https://github.com/KinGao294/awesome-opus5-6-videos) · [Opus 5.6 · Reel](https://github.com/yihui-dev/awesome-opus5-6-videos) · [AI Video Agents](https://github.com/vargHQ/awesome-ai-video-agents) · [Opus 5.6 Games](https://github.com/JackChen-me/awesome-claude-opus-5.6-games) · [Astra Games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) · [Game Arcade](https://github.com/ygx2378/awesome-fable-5-2-games) · [HTML Games](https://github.com/moolukk/awesome-ai-html-games) · [Awesome AI 3D](https://github.com/carpentry-liu/awesome-astra-3d) · [Opus 5.6 Showcase](https://github.com/mehditalebidev/claude-opus-5-6-showcase) · [Opus 5.6 × 20](https://github.com/az9713/opus-5.6-20-showcases) · [Vibe Coding Websites](https://github.com/liyupi/awesome-vibe-coding-websites) · [Opus 5.6 Skills](https://github.com/LuxRealGrowth/awesome-opus-5.6-skills) · [Research Skills](https://github.com/luwill/research-skills) · [Anthropic Skills](https://github.com/anthropics/skills) · [Claude Code](https://github.com/hesreallyhim/awesome-claude-code) · [Claude Plugins](https://github.com/anthropics/claude-plugins-official) · [Claude Cookbooks](https://github.com/anthropics/claude-cookbooks) · [Claude 5.5](https://github.com/zhuyansen/awesome-opus-5.5-video) · [Sonnet 5.5](https://github.com/mehditalebidev/claude-sonnet-5-5-showcase) · [Fable 5.2 · Play](https://github.com/fengyiqicoder/awesome-fable-5.2) · [Fable 5.2 · Films](https://github.com/BubbleBrainBB/awesome-fable-5.2) · [Claude Artifacts](https://github.com/xianyu110/Awesome-Claude-Artifacts-CN) · [Astra / Claude / Kimi](https://github.com/TripoGrowthLab/awesome-3d-prompts) · [Claude 3D](https://github.com/sunsiyuan/awesome-claude-3d-videos)
+
+**[Cohere ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=Cohere)**　[Cohere](https://github.com/cohere-ai/cohere-developer-experience/blob/main/notebooks/README.md)
+
+**[ComfyUI ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=ComfyUI)**　[ComfyUI Templates](https://github.com/Comfy-Org/workflow_templates) · [ComfyUI](https://github.com/lucianosb/awesome-comfyui) · [Wan 2.2](https://github.com/vdaular/AI_Joe_ComfyUI_Workflows) · [Runway & ComfyUI](https://github.com/RosenFFF/awesome-ai-video-comfyui-workflows)
+
+**[Copilot ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=Copilot)**　[GitHub Copilot](https://github.com/github/awesome-copilot)
+
+**[Cosmos ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=Cosmos)**　[NVIDIA Cosmos](https://github.com/ajeetraina/awesome-nvidia-cosmos)
+
+**[DeepSeek ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=DeepSeek)**　[DeepSeek Harness](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) · [DeepSeek Integrations](https://github.com/deepseek-ai/awesome-deepseek-integration) · [DeepSeek](https://github.com/langgptai/awesome-deepseek-prompts)
+
+**[Doubao ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=Doubao)**　[Doubao](https://github.com/zhangheli/awesome-doubao-images)
+
+**[ElevenLabs ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=ElevenLabs)**　[ElevenLabs](https://github.com/elevenlabs/skills)
+
+**[FLUX ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=FLUX)**　[FLUX.2](https://github.com/fujc683/awesome-flux-2-prompts)
+
+**[Gemini ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=Gemini)**　[Gemini 4 Neon](https://github.com/cheercheung/awesome-gemini-4-neon-use-cases) · [AI Showcase](https://github.com/YuanyuanMa03/awesome-ai-showcase) · [Game Arcade](https://github.com/ygx2378/awesome-fable-5-2-games) · [HTML Games](https://github.com/moolukk/awesome-ai-html-games) · [Nano Banana 3](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · [Gemini CLI](https://github.com/Piebald-AI/awesome-gemini-cli) · [Gemini Cookbook](https://github.com/google-gemini/cookbook) · [Gemini 4 Hydrogen](https://github.com/sandbase-lab/awesome-gemini-4-hydrogen) · [Gemini 4 Argon · Code](https://github.com/sandbase-lab/awesome-gemini4-argon) · [Gemini 4 Argon · Video](https://github.com/yihui-dev/awesome-gemini4-argon-videos) · [Gemini 3](https://github.com/YouMind-OpenLab/awesome-gemini-3-prompts) · [Nano Banana / Pro](https://github.com/PicoTrex/Awesome-Nano-Banana-images)
+
+**[Gemma ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=Gemma)**　[Gemma](https://github.com/google-gemma/awesome-gemma)
+
+**[Genie ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=Genie)**　[Genie 4](https://github.com/BeatAPI/awesome-genie-4-prompts)
+
+**[GLM ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=GLM)**　[Game Arcade](https://github.com/ygx2378/awesome-fable-5-2-games) · [GLM-5.4](https://github.com/cheercheung/awesome-glm-5-4-use-cases) · [GLM-5.3](https://github.com/archorfight/awesome-glm-5.3)
+
+**[GPT ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=GPT)**　[GPT-6.3 Astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) · [GPT-Ada](https://github.com/evalcases/awesome-gpt-ada-cases) · [AI Showcase](https://github.com/YuanyuanMa03/awesome-ai-showcase) · [GPT-6.3 Astra · Shorts](https://github.com/mofa-si/awesome-gpt-6-3-astra-videos) · [Astra Motion](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design) · [AI Video Agents](https://github.com/vargHQ/awesome-ai-video-agents) · [Astra Games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) · [Game Arcade](https://github.com/ygx2378/awesome-fable-5-2-games) · [HTML Games](https://github.com/moolukk/awesome-ai-html-games) · [Awesome AI 3D](https://github.com/carpentry-liu/awesome-astra-3d) · [Astra Blender](https://github.com/JackChen-me/awesome-gpt-6.3-astra-blender) · [Skydive & GPT-Ada](https://github.com/LambdaHumanoid/Awesome-Skydive-GPT-Ada-Robotics) · [Vibe Coding Websites](https://github.com/liyupi/awesome-vibe-coding-websites) · [Research Skills](https://github.com/luwill/research-skills) · [Codex CLI](https://github.com/RoggeOhta/awesome-codex-cli) · [OpenAI Plugins](https://github.com/openai/plugins) · [OpenAI Cookbook](https://github.com/openai/openai-cookbook) · [GPT-6.2 Astra](https://github.com/sandbase-lab/awesome-gpt-6-2-astra) · [GPT-6 Astra · Games](https://github.com/MartinDelophy/awesome-gpt-6-astra) · [GPT-6 Astra · Robotics](https://github.com/zjwzcx/Awesome-Astra-Embodied-AI) · [GPT-5.6](https://github.com/Evolink-AI/awesome-gpt-5.6-usecases) · [GPT-4o](https://github.com/jamez-bondos/awesome-gpt4o-images) · [GPT Image 2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2) · [GPT Image 2 · Lovimg](https://github.com/nansshan/awesome-gpt-image-2-5) · [Astra / Claude / Kimi](https://github.com/TripoGrowthLab/awesome-3d-prompts)
+
+**[Grok ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=Grok)**　[AI Showcase](https://github.com/YuanyuanMa03/awesome-ai-showcase) · [Grok Imagine](https://github.com/YouMind-OpenLab/awesome-grok-imagine-prompts) · [Grok Imagine · Motion](https://github.com/imagineVid/awesome-grok-imagine-video-prompts-and-skills) · [xAI Cookbook](https://github.com/xai-org/xai-cookbook) · [Grok Build](https://github.com/DominikTobureto/awesome-grok-build) · [Grok Bot](https://github.com/sit-in/awesome-grokbot-playbooks) · [Grok](https://github.com/langgptai/awesome-grok-prompts)
+
+**[Hailuo ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=Hailuo)**　[Veo / Jimeng / Hailuo](https://github.com/songguoxs/awesome-video-prompts)
+
+**[HappyHorse ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=HappyHorse)**　[HappyHorse](https://github.com/techedger/awesome-happyhorse-prompts)
+
+**[Hunyuan3D ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=Hunyuan3D)**　[Hunyuan3D / TripoSG / TRELLIS](https://github.com/wendashi/awesome-3D-Generative-Models)
+
+**[Ideogram ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=Ideogram)**　[Ideogram 4.0](https://github.com/EvoLinkAI/awesome-ideogram-4.0-prompts)
+
+**[Jimeng ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=Jimeng)**　[Veo / Jimeng / Hailuo](https://github.com/songguoxs/awesome-video-prompts)
+
+**[Kimi ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=Kimi)**　[Kimi K3.1](https://github.com/sandbase-lab/awesome-kimi-k3-1) · [Astra / Claude / Kimi](https://github.com/TripoGrowthLab/awesome-3d-prompts)
+
+**[Kling ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=Kling)**　[Kling 3.0 / Omni](https://github.com/DSeaStar/awesome-kling)
+
+**[Llama ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=Llama)**　[Llama 2 / 3 / 4](https://github.com/langgptai/awesome-llama-prompts)
+
+**[LTX ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=LTX)**　[LTX-2](https://github.com/wildminder/awesome-ltx2)
+
+**[Marble ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=Marble)**　[Marble & Worlds](https://github.com/ljhou/awesome-world-models-video-games-3d)
+
+**[MiniMax ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=MiniMax)**　[MiniMax H3 · Tools](https://github.com/MiniMax-AI/awesome-minimax-h3-integration) · [MiniMax H3 · Prompts](https://github.com/BeatAPI/awesome-minimax-h3-prompts)
+
+**[Mistral ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=Mistral)**　[Mistral](https://github.com/mistralai/cookbook) · [Mistral Vibe](https://github.com/kesslernity/awesome-mistral-vibe-skills)
+
+**[Muse ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=Muse)**　[Muse](https://github.com/apimodels/muse-video-prompts)
+
+**[Cross-platform ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=Other)**　[AI Video Prompts](https://github.com/Li-Evan/awesome-ai-video-prompts) · [AI Video Creation](https://github.com/ZanePoe/awesome_ai_video_creation) · [Drama & Comics](https://github.com/UnderleveledBuilder/awesome-short-drama-skills) · [Remotion](https://github.com/remotion-dev/skills) · [Pexo](https://github.com/pexoai/pexo-skills) · [GameDev Skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) · [Designer Skills](https://github.com/Owl-Listener/designer-skills) · [Google Stitch](https://github.com/google-labs-code/stitch-skills) · [Vercel Skills](https://github.com/vercel-labs/agent-skills) · [Open Image Prompts](https://github.com/NanmiCoder/open-image-prompts) · [Marketing Skills](https://github.com/coreyhaines31/marketingskills) · [MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) · [Agent Skills](https://github.com/VoltAgent/claude-code-skills) · [Docker Skills](https://github.com/docker/skills) · [GenAI Agents](https://github.com/NirDiamant/GenAI_Agents) · [Image & Video Prompts](https://github.com/ai-boost/awesome-image-video-prompts) · [CAD & Image to 3D](https://github.com/RosenFFF/awesome-ai-architecture-cad-3d) · [AI Archviz](https://github.com/QuantGeekDev/awesome-ai-archviz) · [Gaussian Skills](https://github.com/jaccen/Awesome-Gaussian-Skills) · [World Model Registry](https://github.com/rishsadh/world-model-registry) · [3D & 4D Worlds](https://github.com/worldbench/awesome-3d-4d-world-models) · [Interactive Worlds](https://github.com/EasonTuT/Awesome-Interactive-World-Model)
+
+**[Qwen ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=Qwen)**　[Qwen 4 Max](https://github.com/sandbase-lab/awesome-qwen4-max) · [Qwen 4](https://github.com/BeatAPI/awesome-qwen4-videos) · [Qwen Image 2.1](https://github.com/fujc683/awesome-qwen-image-prompts) · [Qwen3.6-Plus](https://github.com/AlibabaCloud-Official/Awesome-Qwen3.6)
+
+**[Recraft ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=Recraft)**　[Recraft](https://github.com/freebeatfit/awesome-recraft-prompts)
+
+**[Runway ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=Runway)**　[Runway & ComfyUI](https://github.com/RosenFFF/awesome-ai-video-comfyui-workflows)
+
+**[Seedance ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=Seedance)**　[Seedance](https://github.com/LearnPrompt/awesome-seedance) · [Seedance 2.0](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts)
+
+**[Seedream ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=Seedream)**　[Seedream 5.0](https://github.com/fujc683/awesome-seedream-5-prompts)
+
+**[Sora ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=Sora)**　[Sora 2](https://github.com/zhangchenchen/awesome_sora2_prompt)
+
+**[Suno ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=Suno)**　[Suno · Tools](https://github.com/Zizwar/Awesome-Suno) · [Suno · Prompts](https://github.com/naqashmunir21/awesome-suno-prompts)
+
+**[TRELLIS ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=TRELLIS)**　[Hunyuan3D / TripoSG / TRELLIS](https://github.com/wendashi/awesome-3D-Generative-Models)
+
+**[TripoSG ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=TripoSG)**　[Hunyuan3D / TripoSG / TRELLIS](https://github.com/wendashi/awesome-3D-Generative-Models)
+
+**[Veo ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=Veo)**　[Veo 3](https://github.com/jax-explorer/awesome-veo3-videos) · [Veo / Jimeng / Hailuo](https://github.com/songguoxs/awesome-video-prompts)
+
+**[Wan ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=Wan)**　[Wan 2.2](https://github.com/vdaular/AI_Joe_ComfyUI_Workflows)
+
+**[Z-Image ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=models&filter=Z-Image)**　[Z-Image Turbo](https://github.com/camenduru/awesome-z-image-turbo)
+
+<a id="dates"></a>
+
+## Timeline
+
+Selected announcements with primary sources. One collection can cover several releases.
+
+[Repository creation ↗](https://qianjinhao.github.io/awesome-model-lists/?lang=en&by=dates&filter=created)
+
+**[2026-12-21 · Claude Opus 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)**　[Opus 5.6](https://github.com/flowith-ai/awesome-claude-opus-5.6) · [Opus 5.6 · Shot studies](https://github.com/KinGao294/awesome-opus5-6-videos) · [Opus 5.6 · Reel](https://github.com/yihui-dev/awesome-opus5-6-videos) · [Opus 5.6 Games](https://github.com/JackChen-me/awesome-claude-opus-5.6-games) · [Opus 5.6 Showcase](https://github.com/mehditalebidev/claude-opus-5-6-showcase) · [Opus 5.6 × 20](https://github.com/az9713/opus-5.6-20-showcases) · [Opus 5.6 Skills](https://github.com/LuxRealGrowth/awesome-opus-5.6-skills) · [Awesome AI 3D](https://github.com/carpentry-liu/awesome-astra-3d)
+
+**[2026-12-21 · Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)**　[Sonnet 5.6](https://github.com/evalcases/awesome-claude-sonnet-5-6-cases)
+
+**[2026-12-21 · GPT-Ada](https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596)**　[GPT-Ada](https://github.com/evalcases/awesome-gpt-ada-cases) · [Skydive & GPT-Ada](https://github.com/LambdaHumanoid/Awesome-Skydive-GPT-Ada-Robotics) · [Astra Games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) · [Awesome AI 3D](https://github.com/carpentry-liu/awesome-astra-3d)
+
+**[2026-12-11 · GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)**　[GPT-6.3 Astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) · [GPT-6.3 Astra · Shorts](https://github.com/mofa-si/awesome-gpt-6-3-astra-videos) · [Astra Motion](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design) · [Astra Games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) · [Astra Blender](https://github.com/JackChen-me/awesome-gpt-6.3-astra-blender) · [Awesome AI 3D](https://github.com/carpentry-liu/awesome-astra-3d)
+
+**[2026-12-08 · Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)**　[Nano Banana 3](https://github.com/nexu-io/awesome-nano-banana-3-prompts)
+
+**[2026-11-18 · Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)**　[Gemini 4 Neon](https://github.com/cheercheung/awesome-gemini-4-neon-use-cases)
+
+**[2026-11-17 · GPT-6.2 Astra](https://openai.com/index/introducing-gpt-6-2-astra-sol/)**　[GPT-6.2 Astra](https://github.com/sandbase-lab/awesome-gpt-6-2-astra) · [Game Arcade](https://github.com/ygx2378/awesome-fable-5-2-games)
+
+**[2026-11-12 · Gemini 4 Hydrogen](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-Hydrogen/)**　[Gemini 4 Hydrogen](https://github.com/sandbase-lab/awesome-gemini-4-hydrogen)
+
+**[2026-11-09 · Claude Fable 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2)**　[Fable 5.2 · Play](https://github.com/fengyiqicoder/awesome-fable-5.2) · [Fable 5.2 · Films](https://github.com/BubbleBrainBB/awesome-fable-5.2) · [Game Arcade](https://github.com/ygx2378/awesome-fable-5-2-games)
+
+**[2026-10-27 · Genie 4](https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/)**　[Genie 4](https://github.com/BeatAPI/awesome-genie-4-prompts)
+
+**[2026-09-30 · Gemini 4 Argon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/)**　[Gemini 4 Argon · Code](https://github.com/sandbase-lab/awesome-gemini4-argon) · [Gemini 4 Argon · Video](https://github.com/yihui-dev/awesome-gemini4-argon-videos)
+
+**[2026-09-28 · Claude Sonnet 5.5](https://www.anthropic.com/claude-sonnet-5-5)**　[Sonnet 5.5](https://github.com/mehditalebidev/claude-sonnet-5-5-showcase) · [Claude 5.5](https://github.com/zhuyansen/awesome-opus-5.5-video)
+
+**[2026-09-22 · Claude Opus 5.5](https://www.anthropic.com/claude-opus-5-5)**　[Claude 5.5](https://github.com/zhuyansen/awesome-opus-5.5-video) · [HTML Games](https://github.com/moolukk/awesome-ai-html-games)
+
+**[2026-09-03 · GPT-6 Astra](https://deploymentsafety.openai.com/gpt-6-astra)**　[GPT-6 Astra · Games](https://github.com/MartinDelophy/awesome-gpt-6-astra) · [GPT-6 Astra · Robotics](https://github.com/zjwzcx/Awesome-Astra-Embodied-AI)
+
+**[2026-04-21 · GPT Image 2](https://openai.com/index/introducing-chatgpt-images-2-0/)**　[GPT Image 2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2) · [GPT Image 2 · Lovimg](https://github.com/nansshan/awesome-gpt-image-2-5)
+
+**[2025-11-25 · FLUX.2](https://bfl.ai/blog/flux-2)**　[FLUX.2](https://github.com/fujc683/awesome-flux-2-prompts)
+
+**[2025-11-20 · Nano Banana Pro](https://blog.google/innovation-and-ai/products/nano-banana-pro/)**　[Nano Banana / Pro](https://github.com/PicoTrex/Awesome-Nano-Banana-images)
+
+**[2025-11-18 · Gemini 3](https://blog.google/products-and-platforms/products/gemini/gemini-3-collection/)**　[Gemini 3](https://github.com/YouMind-OpenLab/awesome-gemini-3-prompts)
+
+**[2025-09-30 · Sora 2](https://openai.com/index/sora-2/)**　[Sora 2](https://github.com/zhangchenchen/awesome_sora2_prompt)
+
+**[2025-08-26 · Nano Banana](https://blog.google/products-and-platforms/products/gemini/updated-image-editing-model/)**　[Nano Banana / Pro](https://github.com/PicoTrex/Awesome-Nano-Banana-images)
+
+**[2025-05-20 · Veo 3](https://blog.google/innovation-and-ai/products/generative-media-models-io-2025/)**　[Veo 3](https://github.com/jax-explorer/awesome-veo3-videos)
+
+**[2024-05-13 · GPT-4o](https://openai.com/index/hello-gpt-4o/)**　[GPT-4o](https://github.com/jamez-bondos/awesome-gpt4o-images)
+
+## [Suggest a collection](https://github.com/qianjinhao/awesome-model-lists/issues/new)
+
+Found a collection worth sharing? Send the link, a task and two examples. Please disclose affiliations.
+
+[↑ Back to top](#top)
