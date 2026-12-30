@@ -2,280 +2,194 @@
 
 <div align="center">
 
-**AI 合集的合集 · 16 项任务 · 89 份资源库**
+**AI 合集的合集　·　61 份精选目录　·　案例 35　/　工具 12　/　Skill 14**
 
-A collection of collections, organized by what you want to do.
+[按任务找](#tasks)　 ·　 [按模型找](#models)　 ·　 [工具与插件](#agents)　 ·　 [推荐合集](#contribute)
 
 </div>
 
 ## Tasks
 
-| 我想做什么 | 可以找什么 | 合集数 |
-| :--- | :--- | ---: |
-| [生成视频](#generate-video) | 样片、运镜、分镜 | 10 |
-| [剪片与修复](#edit-footage) | 剪辑、稳像、补帧、去物 | 13 |
-| [做数字人](#animate-people) | 口型、表情、动作 | 4 |
-| [看懂长视频](#analyze-video) | 摘要、字幕描述、事件定位 | 6 |
-| [生成与修改图片](#create-images) | 参考图、提示词、局部重绘 | 8 |
-| [搭图像工作流](#build-workflows) | 模板、节点、工作流文件 | 5 |
-| [生成三维内容](#generate-3d) | 物体与场景 | 2 |
-| [做配乐与音效](#score-video) | 画面配乐、音乐、环境声 | 3 |
-| [处理人声](#process-speech) | 合成、转换、识别 | 4 |
-| [写对话提示词](#write-prompts) | 提示技巧与范例 | 3 |
-| [辅助编程](#code-with-ai) | 终端、编辑器、规则 | 5 |
-| [搭建智能体](#build-agents) | 技能、工具接入、任务示例 | 5 |
-| [开发模型应用](#build-apps) | 知识库问答、API、集成 | 9 |
-| [本地部署](#run-locally) | 硬件比较、运行框架、加速 | 4 |
-| [训练与评测](#train-and-evaluate) | 训练示例、测试用例、指标 | 3 |
-| [研究视频生成](#study-video-generation) | 可控生成、扩散、世界模型 | 5 |
-
-**第一次来？试试这三条路线。**
-
-- 做旅行短片　[找运镜参考](#generate-video) → [修手持抖动](#edit-footage) → [按画面配乐](#score-video)
-- 把参考图做成自己的作品　[找相似案例](#create-images) → [挑工作流模板](#build-workflows)
-- 做一个能查资料的助手　[搭知识库](#build-apps) → [接工具](#build-agents) → [挑测试题](#train-and-evaluate)
-
-> 每行链接都通向一组可浏览的资源。这里也收作者整理的样片集、官方示例库、工作流模板、论文目录和评测用例。仓库名称不限，跨任务合集只在主要用途下计一次。
-
-## Generate video
-
-**生成视频** · 样片、运镜、分镜
-
-| 合集 | 从这里能找到什么 |
-| :--- | :--- |
-| [Multi-model gallery](https://github.com/Li-Evan/awesome-ai-video-prompts) | 跨模型找样片，按拍摄主题挑提示词 |
-| [Muse Video Prompts](https://github.com/apimodels/muse-video-prompts) | 浏览从 X 整理的 Muse 视频提示词案例 |
-| [Seedance](https://github.com/LearnPrompt/awesome-seedance) | 看原片和复跑效果，拆解商品、纪实和广告镜头 |
-| [Seedance 2.0](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts) | 按案例查分镜、时长和完整提示词 |
-| [Kling 可灵](https://github.com/DSeaStar/awesome-kling) | 从图生视频到带对白的 Vlog，另有俯拍美食示例 |
-| [Hailuo 海螺](https://github.com/Reviral-ai/awesome-hailuo-prompts) | 15 条镜头运动练习，适合试推拉和跟拍 |
-| [Veo 3 showcase](https://github.com/jax-explorer/awesome-veo3-videos) | 先看片，比较镜头风格 |
-| [Veo 3 prompts](https://github.com/liu-kaining/Awesome-Veo3-Prompts) | 中文提示词，按场景找写法 |
-| [Sora 2](https://github.com/zhangchenchen/awesome_sora2_prompt) | 查看视频生成提示词和场景描述 |
-| [Video generation](https://github.com/backblaze-labs/awesome-video-generation) | 比较生成模型、服务和开发资源 |
-
-[↑ 任务目录](#tasks)
-
-## Edit footage
-
-**剪片与修复** · 剪辑、稳像、补帧、去物
-
-| 合集 | 从这里能找到什么 |
-| :--- | :--- |
-| [AI video creation](https://github.com/ZanePoe/awesome_ai_video_creation) | 按制作环节找开源剪辑台和自动化项目 |
-| [AI video editing](https://github.com/Supersynergy/awesome-ai-video-editing) | 比较智能剪辑、后期与开发工具 |
-| [Video agents](https://github.com/vargHQ/awesome-ai-video-agents) | 找 Codex、Claude Code 可用的视频技能和 MCP 服务 |
-| [AI filmmaking](https://github.com/pawapawa007/awesome-ai-filmmaking) | 从电影制作流程找工具和视觉特效资源 |
-| [Video production](https://github.com/ad-si/awesome-video-production) | 补齐录制、素材、制作和交付环节，含传统工具 |
-| [Wan 2.1](https://github.com/KyujinHan/Awesome-Training-Free-WAN2.1-Editing) | 免训练视频编辑，查方法与实现 |
-| [Cinematic editing](https://github.com/wentianli/awesome-video-editing) | 从电影剪辑角度研究镜头选择和衔接 |
-| [Object segmentation](https://github.com/suhwan-cho/awesome-video-object-segmentation) | 逐帧分离主体，为局部处理做准备 |
-| [Inpainting](https://github.com/suhwan-cho/awesome-video-inpainting) | 遮掉路人或物体后，研究怎样补回背景 |
-| [Stabilization](https://github.com/yaochih/awesome-video-stabilization) | 手持镜头抖动，比较稳像方法 |
-| [Frame interpolation](https://github.com/CMLab-Korea/Awesome-Video-Frame-Interpolation) | 在相邻帧间补画面，研究慢动作 |
-| [Super resolution](https://github.com/yjsunnn/Awesome-video-super-resolution-diffusion) | 用扩散模型提升视频分辨率 |
-| [Face restoration](https://github.com/kepengxu/Awesome-Video-Face-Restoration) | 专看视频人脸细节修复 |
-
-[↑ 任务目录](#tasks)
+[看同题对照和新作品](#showcases)　 / 　[做视频、短剧和动效](#video)　 / 　[玩游戏、拆解交互](#games)
+
+[做三维场景与机器人实验](#spatial)　 / 　[做网页与界面](#design)　 / 　[出图、配音与转写](#media)
+
+[做研究、文档和营销](#work)　 / 　[编程、接工具和搭智能体](#agents)
+
+### 同一个任务，两个模型做出了什么？
+
+| 案例分区 | 🎬 | 🎮 | 🖥️ | 🧊 | 🛠️ | ⚖️ |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| Opus 5.6 | [视频](https://github.com/flowith-ai/awesome-claude-opus-5.6/blob/main/cases/av.md) | [游戏](https://github.com/flowith-ai/awesome-claude-opus-5.6/blob/main/cases/games.md) | [网页](https://github.com/flowith-ai/awesome-claude-opus-5.6/blob/main/cases/ui.md) | [3D](https://github.com/flowith-ai/awesome-claude-opus-5.6/blob/main/cases/3d.md) | [智能体](https://github.com/flowith-ai/awesome-claude-opus-5.6/blob/main/cases/agents.md) | [对照](https://github.com/flowith-ai/awesome-claude-opus-5.6/blob/main/cases/compare.md) |
+| GPT-6.3 Astra | [视频](https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/cases/av.md) | [游戏](https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/cases/games.md) | [网页](https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/cases/ui.md) | [3D](https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/cases/3d.md) | [智能体](https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/cases/agents.md) | [对照](https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/cases/compare.md) |
 
-## Animate people
-
-**做数字人** · 口型、表情、动作
-
-| 合集 | 从这里能找到什么 |
-| :--- | :--- |
-| [Talking heads](https://github.com/Kedreamix/Awesome-Talking-Head-Synthesis) | 先看能跑的开源说话头像项目，再查数据集 |
-| [Audio-driven faces](https://github.com/KangweiiLiu/Awesome_Audio-driven_Talking-Face-Generation) | 研究如何用声音驱动嘴型与表情 |
-| [3D motion](https://github.com/Run542968/Awesome-3D-Human-Motion-Generation) | 查人体动作序列的生成方法 |
-| [Digital humans](https://github.com/weihaox/awesome-digital-human) | 查着装人体建模和数字人研究 |
+**先看一个例子**　[同一组提示词，两座圣诞小镇](https://github.com/carpentry-liu/awesome-astra-3d)。可以看两版演示、翻提示词、读着色器源码。作者给 Astra 版追加过纠错，适合研究实现差异，不能据此排模型名次。
 
-[↑ 任务目录](#tasks)
+## Models
 
-## Analyze video
+
+| 模型 | 直接打开合集 |
+| :-- | :-- |
+| Claude Opus 5.6 | [作品总览](https://github.com/flowith-ai/awesome-claude-opus-5.6) · [视频](https://github.com/KinGao294/awesome-opus5-6-videos) · [游戏](https://github.com/JackChen-me/awesome-claude-opus-5.6-games) · [网页](https://github.com/mehditalebidev/claude-opus-5-6-showcase) · [Skill](https://github.com/LuxRealGrowth/awesome-opus-5.6-skills) |
+| GPT-6.3 Astra | [作品总览](https://github.com/flowith-ai/awesome-gpt-6.3-astra) · [视频](https://github.com/mofa-si/awesome-gpt-6-3-astra-videos) · [动效](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design) · [Blender](https://github.com/JackChen-me/awesome-gpt-6.3-astra-blender) · [游戏¹](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) |
+| Claude Sonnet 5.6 | [案例与提示词](https://github.com/evalcases/awesome-claude-sonnet-5-6-cases) · [3D¹](https://github.com/carpentry-liu/awesome-astra-3d) |
+| GPT-Ada | [案例与提示词](https://github.com/evalcases/awesome-gpt-ada-cases) · [机器人¹](https://github.com/LambdaHumanoid/Awesome-Skydive-GPT-Ada-Robotics) · [游戏¹](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) |
+| Gemini 4 Neon | [原型与评测](https://github.com/cheercheung/awesome-gemini-4-neon-use-cases) |
+| Qwen 4 Max / Qwen 4 | [Max 案例](https://github.com/sandbase-lab/awesome-qwen4-max) · [Qwen 4 视频](https://github.com/BeatAPI/awesome-qwen4-videos) |
+| Fable 5.2 / GLM-5.4 | [跨模型游戏¹](https://github.com/ygx2378/awesome-fable-5-2-games) |
+| Seedance / 可灵 | [复跑对照](https://github.com/LearnPrompt/awesome-seedance) · [Seedance 2.0](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts) · [可灵 3.0](https://github.com/DSeaStar/awesome-kling) |
+| Grok Imagine / Muse | [Grok 视频](https://github.com/YouMind-OpenLab/awesome-grok-imagine-prompts) · [Muse 视频](https://github.com/apimodels/muse-video-prompts) |
+| Nano Banana 3 / Qwen Image 2.1 | [Nano Banana 模板](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · [Qwen 成图](https://github.com/fujc683/awesome-qwen-image-prompts) |
 
-**看懂长视频** · 摘要、字幕描述、事件定位
+| 通用生态 · 不限定版本 | 直接打开合集 |
+| :-- | :-- |
+| OpenAI / Codex | [代码示例](https://github.com/openai/openai-cookbook) · [工具](https://github.com/RoggeOhta/awesome-codex-cli) · [插件](https://github.com/openai/plugins) |
+| Anthropic / Claude Code | [代码示例](https://github.com/anthropics/claude-cookbooks) · [工具](https://github.com/hesreallyhim/awesome-claude-code) · [Skills](https://github.com/anthropics/skills) · [插件](https://github.com/anthropics/claude-plugins-official) |
+| Google / Gemini | [代码示例](https://github.com/google-gemini/cookbook) · [CLI](https://github.com/Piebald-AI/awesome-gemini-cli) · [Stitch](https://github.com/google-labs-code/stitch-skills) |
+| DeepSeek | [应用接入](https://github.com/deepseek-ai/awesome-deepseek-integration) · [Harness 插件](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) |
+| 音视频制作 | [Remotion](https://github.com/remotion-dev/skills) · [Pexo](https://github.com/pexoai/pexo-skills) · [ElevenLabs](https://github.com/elevenlabs/skills) |
+
+¹ 多模型合辑，打开后按作品查看具体归属。型号沿用上游标注，部分作品由多个模型协作完成。下方每个仓库只计一次。
 
-| 合集 | 从这里能找到什么 |
-| :--- | :--- |
-| [Summarization](https://github.com/fjchange/Awesome_Video_Summarization) | 从长素材中挑关键片段 |
-| [Captioning](https://github.com/tgc1997/Awesome-Video-Captioning) | 视频描述基础文献，覆盖 2015–2020 年 |
-| [Long video](https://github.com/ttengwang/Awesome_Long_Form_Video_Understanding) | 研究长片中的事件关系与时间定位 |
-| [Video LLMs](https://github.com/yoloytang/Awesome-LLMs-for-Video-Understanding) | 比较多模态模型怎样看懂视频 |
-| [Video agents](https://github.com/zjuruizhechen/Awesome-Video-Agent) | 查多步视频推理和智能体论文 |
-| [Datasets](https://github.com/xiaobai1217/Awesome-Video-Datasets) | 按任务查评测和训练素材 |
+## Showcases
 
-[↑ 任务目录](#tasks)
+**看同题对照和新作品**
 
-## Create images
+| 合集 | 类型 | 适合拿来做什么 |
+| :-- | :-- | :-- |
+| [Opus 5.6 · Flowith](https://github.com/flowith-ai/awesome-claude-opus-5.6) | 案例 | 从 X 原帖看代码动画、网页与物理模拟，另有同题对照 |
+| [GPT-6.3 Astra · Flowith](https://github.com/flowith-ai/awesome-gpt-6.3-astra) | 案例 | 看演示后继续找代码、提示词和作者公开的制作过程 |
+| [Sonnet 5.6 · EvalCases](https://github.com/evalcases/awesome-claude-sonnet-5-6-cases) | 案例 | 按预览挑作品，再看背景和作者公开的提示词 |
+| [GPT-Ada · EvalCases](https://github.com/evalcases/awesome-gpt-ada-cases) | 案例 | 从作品回看任务描述、输入与输出 |
+| [Gemini 4 Neon](https://github.com/cheercheung/awesome-gemini-4-neon-use-cases) | 案例 | 查界面原型、工作流和实际评测中遇到的限制 |
+| [Qwen 4 Max](https://github.com/sandbase-lab/awesome-qwen4-max) | 案例 | 找视频、提示词及模型对比 |
+| [AI Showcase](https://github.com/YuanyuanMa03/awesome-ai-showcase) | 案例 | 跨 Claude、ChatGPT、Grok 和 Gemini 找点子，附入门提示词 |
 
-**生成与修改图片** · 参考图、提示词、局部重绘
+[↑ 按任务](#tasks)　·　[按模型](#models)
 
-| 合集 | 从这里能找到什么 |
-| :--- | :--- |
-| [Open Image Prompts](https://github.com/NanmiCoder/open-image-prompts) | 按图找提示词，再看同类案例 |
-| [Image Prompts](https://github.com/songguoxs/gpt4o-image-prompts) | 比较豆包、Grok 和 Nano Banana 等模型的提示词写法 |
-| [Nano Banana](https://github.com/PicoTrex/Awesome-Nano-Banana-images) | 参考成图和改图提示词 |
-| [GPT-4o Images](https://github.com/jamez-bondos/awesome-gpt4o-images) | 对照提示词与生成效果 |
-| [Qwen-Image 2.1](https://github.com/wildminder/awesome-qwen-image) | 查权重、量化和 LoRA |
-| [FLUX.1](https://github.com/AINativeLab/awesome-flux-ai) | 看模型版本、演示与风格资源 |
-| [Stable Diffusion](https://github.com/doanbactam/awesome-stable-diffusion) | 选择界面、工具和开发库 |
-| [Image editing](https://github.com/FudanCVL/Awesome-Image-Editing) | 研究文字和多模态条件下的局部改图 |
+## Video
 
-[↑ 任务目录](#tasks)
+**做视频、短剧和动效**
 
-## Build workflows
+| 合集 | 类型 | 适合拿来做什么 |
+| :-- | :-- | :-- |
+| [Opus 5.6 · 镜头拆解](https://github.com/KinGao294/awesome-opus5-6-videos) | 案例 | 区分作者公开的提示词和整理者看画面反推的版本 |
+| [Opus 5.6 · 精选放映](https://github.com/yihui-dev/awesome-opus5-6-videos) | 案例 | 先看剪辑集锦，再按叙事、科普或动效找作者 |
+| [GPT-6.3 Astra · 短片](https://github.com/mofa-si/awesome-gpt-6-3-astra-videos) | 案例 | 代码短片与讲解动画，未公开提示词的作品会注明 |
+| [GPT-6.3 Astra · 动效](https://github.com/motionvideohq/awesome-gpt-6-3-astra-motion-design) | 案例 | 拆看产品发布片、手机界面、数据图表和动态排版 |
+| [Qwen 4 · 视频](https://github.com/BeatAPI/awesome-qwen4-videos) | 案例 | 按创作者原帖找建筑等题材的演示 |
+| [AI Video Prompts](https://github.com/Li-Evan/awesome-ai-video-prompts) | 案例 | 跨模型按拍摄题材找样片与提示词 |
+| [Seedance](https://github.com/LearnPrompt/awesome-seedance) | 案例 | 对照原片和复跑结果，再挑纪实或商业镜头模板 |
+| [Seedance 2.0](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts) | 案例 | 需要完整分镜和时长描述时看这里 |
+| [可灵 3.0 / Omni](https://github.com/DSeaStar/awesome-kling) | 案例 | 找带对白的 Vlog、俯拍美食和多模态输入示例 |
+| [Grok Imagine](https://github.com/YouMind-OpenLab/awesome-grok-imagine-prompts) | 案例 | 在 README 看缩略图和提示词，完整播放需跳转 |
+| [Muse](https://github.com/apimodels/muse-video-prompts) | 案例 | 查看从 X 整理的视频提示词 |
+| [AI Video Creation](https://github.com/ZanePoe/awesome_ai_video_creation) | 工具 | 比较剪辑工作台、生成和制作自动化项目 |
+| [AI Video Agents](https://github.com/vargHQ/awesome-ai-video-agents) | 工具 | 找能接入 Codex 或 Claude Code 的视频工具及 MCP 服务 |
+| [短剧与漫剧](https://github.com/UnderleveledBuilder/awesome-short-drama-skills) | Skill | 从选题、改编到对白和分镜，按优缺点选技能包 |
+| [Remotion](https://github.com/remotion-dev/skills) | Skill | 按字幕、地图、渲染等环节找官方技能 |
+| [Pexo](https://github.com/pexoai/pexo-skills) | Skill | 用脚本、图片或声音组织视频制作，涉及第三方服务 |
 
-**搭图像工作流** · 模板、节点、工作流文件
+[↑ 按任务](#tasks)　·　[按模型](#models)
+
+## Games
 
-| 合集 | 从这里能找到什么 |
-| :--- | :--- |
-| [ComfyUI Templates](https://github.com/Comfy-Org/workflow_templates) | 直接查官方工作流模板和子图蓝图 |
-| [Yolain Workflows](https://github.com/yolain/ComfyUI-Yolain-Workflows) | 从基础文生图开始，按预览挑工作流 JSON |
-| [ZHO Workflows](https://github.com/ZHO-ZHO-ZHO/ComfyUI-Workflows-ZHO) | 对照成图选 ComfyUI 工作流 |
-| [ComfyUI](https://github.com/lucianosb/awesome-comfyui) | 入门资源、扩展和工作流 |
-| [Custom nodes](https://github.com/ComfyUI-Workflow/awesome-comfyui) | 已有工作流缺节点时找插件 |
+**玩游戏、拆解交互**
 
-[↑ 任务目录](#tasks)
+| 合集 | 类型 | 适合拿来做什么 |
+| :-- | :-- | :-- |
+| [Opus 5.6 Games](https://github.com/JackChen-me/awesome-claude-opus-5.6-games) | 案例 | 区分有试玩链接的作品和仅有演示的作品 |
+| [Astra Games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) | 案例 | 按标签查网页游戏和验证备注，含 Ada 与 Opus 作品 |
+| [多模型游戏馆](https://github.com/ygx2378/awesome-fable-5-2-games) | 案例 | 按动作、探索、竞速、策略找作品，含 Fable 5.2 和 GLM-5.4 |
+| [HTML Games](https://github.com/moolukk/awesome-ai-html-games) | 案例 | 重点看单文件游戏和交互页面，适合研究实现 |
+| [GameDev Skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | Skill | 按 Godot、Unity、Three.js 等引擎和玩法选技能 |
 
-## Generate 3D
+[↑ 按任务](#tasks)　·　[按模型](#models)
 
-**生成三维内容** · 物体与场景
+## Spatial
 
-| 合集 | 从这里能找到什么 |
-| :--- | :--- |
-| [3D generation](https://github.com/justimyhxu/awesome-3D-generation) | 查三维表示与生成方法 |
-| [3D scenes](https://github.com/hzxie/Awesome-3D-Scene-Generation) | 从单个物体扩展到完整场景 |
+**做三维场景与机器人实验**
 
-[↑ 任务目录](#tasks)
+| 合集 | 类型 | 适合拿来做什么 |
+| :-- | :-- | :-- |
+| [Awesome AI 3D](https://github.com/carpentry-liu/awesome-astra-3d) | 案例 | 按演示、原提示词、Blender 工程或 Three.js 源码筛选 |
+| [Astra Blender](https://github.com/JackChen-me/awesome-gpt-6.3-astra-blender) | 案例 | 专看 GPT-6.3 Astra 的三维短片与场景 |
+| [Skydive 与 GPT-Ada](https://github.com/LambdaHumanoid/Awesome-Skydive-GPT-Ada-Robotics) | 案例 | 按机器人任务查社区演示，注意区分仿真和实机 |
 
-## Score video
+[↑ 按任务](#tasks)　·　[按模型](#models)
 
-**做配乐与音效** · 画面配乐、音乐、环境声
+## Design
 
-| 合集 | 从这里能找到什么 |
-| :--- | :--- |
-| [Vision to music](https://github.com/wzk1015/Awesome-Vision-to-Music-Generation) | 研究如何根据画面内容和节奏生成配乐 |
-| [Music generation](https://github.com/juhayna-zh/Awesome-Music-Generation-Papers) | 查音乐生成论文与方法 |
-| [Text to audio](https://github.com/xiquan-li/Awesome-Audio-Generation) | 研究用文字生成音效和环境声 |
+**做网页与界面**
 
-[↑ 任务目录](#tasks)
+| 合集 | 类型 | 适合拿来做什么 |
+| :-- | :-- | :-- |
+| [Opus 5.6 Showcase](https://github.com/mehditalebidev/claude-opus-5-6-showcase) | 案例 | 每个静态网页项目都附 PROMPT.md，可对照工具和小游戏的实现 |
+| [Opus 5.6 · 20 次复刻](https://github.com/az9713/opus-5.6-20-showcases) | 案例 | 从同一批公开视频重做交互页面、游戏和影片，注明原作者 |
+| [Vibe Coding Websites](https://github.com/liyupi/awesome-vibe-coding-websites) | 案例 | 按页面挑模板、组件与动效，配提示词和 DESIGN.md |
+| [Designer Skills](https://github.com/Owl-Listener/designer-skills) | Skill | 按设计任务挑技能包 |
+| [Google Stitch](https://github.com/google-labs-code/stitch-skills) | Skill | 找 Stitch 的设计技能和插件 |
+| [Vercel Skills](https://github.com/vercel-labs/agent-skills) | Skill | 审查网页设计、React 实现和页面过渡 |
+| [Opus 5.6 Skills](https://github.com/LuxRealGrowth/awesome-opus-5.6-skills) | Skill | 从真实作品反推工作步骤，附来源。属于社区整理 |
 
-## Process speech
+[↑ 按任务](#tasks)　·　[按模型](#models)
 
-**处理人声** · 合成、转换、识别
+## Media
 
-| 合集 | 从这里能找到什么 |
-| :--- | :--- |
-| [ChatTTS](https://github.com/libukai/Awesome-ChatTTS) | 中文对话语音合成工具与资源 |
-| [Voice conversion](https://github.com/JeffC0628/awesome-voice-conversion) | 查语音转换论文与代码 |
-| [Singing voice](https://github.com/guan-yuan/Awesome-Singing-Voice-Synthesis-and-Singing-Voice-Conversion) | 查歌声合成与转换项目 |
-| [ASR & TTS](https://github.com/zzw922cn/awesome-speech-recognition-speech-synthesis-papers) | 从语音识别到语音合成的研究索引 |
+**出图、配音与转写**
 
-[↑ 任务目录](#tasks)
+| 合集 | 类型 | 适合拿来做什么 |
+| :-- | :-- | :-- |
+| [Nano Banana 3](https://github.com/nexu-io/awesome-nano-banana-3-prompts) | 案例 | 按能力找模板和参考图 |
+| [Qwen Image 2.1](https://github.com/fujc683/awesome-qwen-image-prompts) | 案例 | 按类别对照提示词与成图 |
+| [Open Image Prompts](https://github.com/NanmiCoder/open-image-prompts) | 案例 | 从预览图找同类提示词，数据与浏览工具分开提供 |
+| [ComfyUI Templates](https://github.com/Comfy-Org/workflow_templates) | 工具 | 找官方工作流模板和子图蓝图 |
+| [ComfyUI 生态](https://github.com/lucianosb/awesome-comfyui) | 工具 | 需要补节点或换界面时查扩展 |
+| [ElevenLabs](https://github.com/elevenlabs/skills) | Skill | 把文字转成旁白、将录音转成带时间戳的文本或接入实时对话 |
 
-## Write prompts
+[↑ 按任务](#tasks)　·　[按模型](#models)
 
-**写对话提示词** · 提示技巧与范例
+## Work
 
-| 合集 | 从这里能找到什么 |
-| :--- | :--- |
-| [Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | 对照提示方法、应用和论文选写法 |
-| [Qwen](https://github.com/langgptai/awesome-qwen-prompts) | 中文对话提示词 |
-| [Llama](https://github.com/langgptai/awesome-llama-prompts) | 按场景查看提示词样例 |
+**做研究、文档和营销**
 
-[↑ 任务目录](#tasks)
+| 合集 | 类型 | 适合拿来做什么 |
+| :-- | :-- | :-- |
+| [Research Skills](https://github.com/luwill/research-skills) | Skill | 检索论文、准备可编辑的报告幻灯片，核对表格里的证据 |
+| [Anthropic Skills](https://github.com/anthropics/skills) | Skill | 参考文档、表格、演示稿处理的官方技能示例 |
+| [Marketing Skills](https://github.com/coreyhaines31/marketingskills) | Skill | 按落地页、文案和转化分析挑营销技能 |
 
-## Code with AI
+[↑ 按任务](#tasks)　·　[按模型](#models)
 
-**辅助编程** · 终端、编辑器、规则
+## Agents
 
-| 合集 | 从这里能找到什么 |
-| :--- | :--- |
-| [Codex CLI](https://github.com/RoggeOhta/awesome-codex-cli) | 终端扩展、插件和子智能体 |
-| [Claude Code](https://github.com/hesreallyhim/awesome-claude-code) | 查开发工作流和社区工具 |
-| [Gemini CLI](https://github.com/Piebald-AI/awesome-gemini-cli) | 扩展终端开发环境 |
-| [Cursor Rules](https://github.com/PatrickJS/awesome-cursorrules) | 按技术栈找项目规则 |
-| [DeepSeek Agent](https://github.com/deepseek-ai/awesome-deepseek-agent) | 为编程助手配置 DeepSeek |
+**编程、接工具和搭智能体**
 
-[↑ 任务目录](#tasks)
+| 合集 | 类型 | 适合拿来做什么 |
+| :-- | :-- | :-- |
+| [Codex CLI](https://github.com/RoggeOhta/awesome-codex-cli) | 工具 | 查终端扩展、插件与子智能体 |
+| [OpenAI Plugins](https://github.com/openai/plugins) | 工具 | 从官方 Codex 插件示例看技能、命令和配置如何组合 |
+| [Claude Code](https://github.com/hesreallyhim/awesome-claude-code) | 工具 | 浏览开发工作流和社区扩展 |
+| [Claude Plugins](https://github.com/anthropics/claude-plugins-official) | 工具 | 查 Anthropic 维护的插件和目录结构 |
+| [Gemini CLI](https://github.com/Piebald-AI/awesome-gemini-cli) | 工具 | 找命令行开发扩展 |
+| [DeepSeek Harness](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 工具 | 浏览社区维护的 DSH 插件目录 |
+| [DeepSeek Integrations](https://github.com/deepseek-ai/awesome-deepseek-integration) | 工具 | 按应用查 DeepSeek 接入方式 |
+| [MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) | 工具 | 按外部服务找可接入的服务器 |
+| [Agent Skills](https://github.com/VoltAgent/claude-code-skills) | Skill | 按开发团队查技能来源和使用场景 |
+| [Docker Skills](https://github.com/docker/skills) | Skill | 把容器开发任务接入编程助手 |
+| [GenAI Agents](https://github.com/NirDiamant/GenAI_Agents) | 案例 | 按应用场景拆解智能体示例 |
+| [OpenAI Cookbook](https://github.com/openai/openai-cookbook) | 案例 | 按任务查 API 代码示例，留意示例标注的版本 |
+| [Claude Cookbooks](https://github.com/anthropics/claude-cookbooks) | 案例 | 查工具调用、多模态输入和第三方集成 |
+| [Gemini Cookbook](https://github.com/google-gemini/cookbook) | 案例 | 从 API 示例进入可运行的多模态笔记本 |
 
-## Build agents
+[↑ 按任务](#tasks)　·　[按模型](#models)
 
-**搭建智能体** · 技能、工具接入、任务示例
+## Contribute
 
-| 合集 | 从这里能找到什么 |
-| :--- | :--- |
-| [GenAI Agents](https://github.com/NirDiamant/GenAI_Agents) | 按实际用途拆解智能体示例 |
-| [Anthropic Skills](https://github.com/anthropics/skills) | 看文档处理、设计等任务的技能包与目录结构 |
-| [Codex Skills](https://github.com/composio-community/awesome-codex-skills) | 按工作任务挑技能 |
-| [Claude Skills](https://github.com/ComposioHQ/awesome-claude-skills) | 找可复用的任务技能 |
-| [MCP servers](https://github.com/punkpeye/awesome-mcp-servers) | 给不同客户端接入外部工具 |
+推荐一份你会反复打开的合集。请附上[仓库地址、适用任务和两个代表条目](https://github.com/qianjinhao/awesome-model-lists/issues/new)，有商业关联请说明。
 
-[↑ 任务目录](#tasks)
+- **案例**优先收有作品预览、原帖、代码或提示词的目录。反推提示词和原作者公开内容分开标注。
+- **工具与 Skill** 收能按用途挑选的工具目录、插件集或技能包。仓库名不限，单一产品介绍不收。
+- **更新** 新模型发布后优先补实际作品。检查归档状态、示例版本和链接，淘汰过时教程、重复搬运及只有论文标题的清单。
 
-## Build apps
-
-**开发模型应用** · 知识库问答、API、集成
-
-| 合集 | 从这里能找到什么 |
-| :--- | :--- |
-| [RAG Techniques](https://github.com/NirDiamant/RAG_Techniques) | 用示例笔记本比较检索增强方法 |
-| [OpenAI Cookbook](https://github.com/openai/openai-cookbook) | 从可运行代码中挑 API 调用与应用示例 |
-| [Gemini API Cookbook](https://github.com/google-gemini/cookbook) | 从入门笔记本到多模态应用示例 |
-| [Claude Cookbooks](https://github.com/anthropics/claude-cookbooks) | 按任务查 Claude 的代码与实现指南 |
-| [Hugging Face Cookbook](https://github.com/huggingface/cookbook) | 参考社区用开源模型搭应用的实例 |
-| [Google Cloud Gen AI](https://github.com/GoogleCloudPlatform/generative-ai) | 查云端部署和生成式 AI 应用示例 |
-| [DeepSeek](https://github.com/deepseek-ai/awesome-deepseek-integration) | 查哪些应用支持接入 |
-| [Gemini](https://github.com/ZeroLu/awesome-gemini-ai) | 浏览应用和开发资源 |
-| [GPT](https://github.com/formulahendry/awesome-gpt) | 通用项目与工具 |
-
-[↑ 任务目录](#tasks)
-
-## Run locally
-
-**本地部署** · 硬件比较、运行框架、加速
-
-| 合集 | 从这里能找到什么 |
-| :--- | :--- |
-| [GPU Benchmarks](https://github.com/XiongjieDai/GPU-Benchmarks-on-LLM-Inference) | 比较 NVIDIA 多卡与 Apple Silicon 的大模型推理记录 |
-| [Local LLM](https://github.com/rafska/awesome-local-llm) | 比较本地运行平台 |
-| [Ollama](https://github.com/EndoTheDev/Awesome-Ollama) | 找兼容的客户端和开发框架 |
-| [Inference](https://github.com/xlite-dev/Awesome-LLM-Inference) | 研究推理速度与显存优化 |
-
-[↑ 任务目录](#tasks)
-
-## Train and evaluate
-
-**训练与评测** · 训练示例、测试用例、指标
-
-| 合集 | 从这里能找到什么 |
-| :--- | :--- |
-| [PyTorch Examples](https://github.com/pytorch/examples) | 对照不同任务的训练示例 |
-| [OpenAI Evals](https://github.com/openai/evals) | 查已有评测用例注册表，选可复用的测试 |
-| [LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness) | 查评测任务库，选择数据集和计分方式 |
-
-[↑ 任务目录](#tasks)
-
-## Study video generation
-
-**研究视频生成** · 可控生成、扩散、世界模型
-
-| 合集 | 从这里能找到什么 |
-| :--- | :--- |
-| [Controllable video](https://github.com/Tonyiyi/Awesome-Controllable-Video-Generation) | 研究如何控制主体、动作和镜头 |
-| [Text to video](https://github.com/soraw-si/Awesome-Text-to-Video-Generation) | 只看文字驱动的视频生成研究 |
-| [Video generation studies](https://github.com/AlonzoLeeeooo/awesome-video-generation) | 按研究方向浏览生成论文 |
-| [Video diffusion](https://github.com/showlab/Awesome-Video-Diffusion) | 从扩散模型看生成、编辑和恢复 |
-| [World models](https://github.com/knightnemo/Awesome-World-Models) | 延伸到环境动态预测和交互模拟 |
-
-[↑ 任务目录](#tasks)
-
----
-
-### Recommend a collection · 推荐合集
-
-[提交推荐](https://github.com/qianjinhao/awesome-model-lists/issues/new)时，请写明要完成的任务、合集地址，以及其中两个值得看的条目。只有单个工具、单篇文章或单条提示词的项目不单独收录。欢迎指正失效链接和分类错误。
-
-When submitting a collection, include the task, URL and two useful entries. Please disclose affiliations. Collections in any language are welcome.
-
-**2026-12-30** · Reviewed repository status and README scope. Individual tools, prompts and benchmark results have not been independently tested.
+Reviewed 2026-12-30 · Repository descriptions and activity checked. Third-party claims, demos and skills have not been independently tested.

@@ -7,9 +7,9 @@
 <rect width="1200" height="300" rx="24" fill="#151729"/>
 <rect width="1200" height="300" rx="24" fill="url(#grid)" opacity=".55"/>
 <g font-family="Arial,Helvetica,sans-serif">
-<g fill="#c5fa66" transform="translate(58 56)"><path d="M-4 0h36M14 -18v36M1 -13l26 26M1 13l26 -26" stroke="#c5fa66" stroke-width="5"/><text x="54" y="7" font-size="18" font-weight="bold" letter-spacing="4">TASK INDEX</text></g>
+<g fill="#c5fa66" transform="translate(58 56)"><path d="M-4 0h36M14 -18v36M1 -13l26 26M1 13l26 -26" stroke="#c5fa66" stroke-width="5"/><text x="54" y="7" font-size="18" font-weight="bold" letter-spacing="4">MODEL  /  TASK</text></g>
 <text x="54" y="166" font-weight="bold" font-size="72" letter-spacing="-3" fill="#faf9ef">AI Collection Atlas</text>
-<text x="60" y="235" fill="#c6c9e4" font-size="26">A collection of collections, organized by task.</text>
+<text x="60" y="235" fill="#c6c9e4" font-size="26">Showcases   /   Tools   /   Agent Skills</text>
 </g>
 <g stroke="#151729" stroke-width="5" stroke-linejoin="round">
 <path d="M858 237V73Q858 61 870 61H935L955 82H1116Q1130 82 1130 95V237Z" fill="#82bd46"/>
